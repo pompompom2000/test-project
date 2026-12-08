@@ -17,7 +17,9 @@ GAZOU = {
   '01': (6525, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">どんな調査か',
          u'価格転嫁率の説明図。コストが1万円上がり、取引先と話し合って値段に乗せられたのが5,750円、会社がかぶったのが4,250円。この場合の価格転嫁率は57.5％。',
          u'上がったコストのうち、値段に乗せられた割合が「価格転嫁率」です。', True),
-  # 02: 目印 u'<!-- wp:paragraph {"fontSize":"medium"} -->\n<p class="has-medium-font-size">建設と砕石は、半年前より'
+  '02': (6527, u'<!-- wp:paragraph {"fontSize":"medium"} -->\n<p class="has-medium-font-size">建設と砕石は、半年前より',
+         u'業種別の、値上げを認めてもらえた割合。化学72.6％、建設55.9％、砕石など53.7％、トラック運送37.6％。全体の平均は57.5％。',
+         u'建設と砕石は真ん中あたり。トラック運送は32業種の中で下から3番目です。', False),
   # 03: 目印 u'<!-- wp:paragraph {"fontSize":"medium"} -->\n<p class="has-medium-font-size">国から市町村へと'
   # 04: 目印 u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">まとめ'
 }
