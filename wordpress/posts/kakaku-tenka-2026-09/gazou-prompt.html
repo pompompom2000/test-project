@@ -1,0 +1,362 @@
+<title>価格転嫁の画像プロンプト</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --paper:#F1F1EE; --surface:#FFFFFF; --sunk:#E8E7E2;
+    --ink:#262421; --muted:#6C6960; --line:#D6D4CD;
+    --accent:#1F4E86; --accent-ink:#163A66; --accent-wash:#E2EAF5;
+    --warn:#8A3B2E; --warn-wash:#F7E7E3;
+    --step:clamp(15px,1.4vw,16px);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#161513; --surface:#211F1C; --sunk:#1A1917;
+      --ink:#EEEAE3; --muted:#A39D93; --line:#35322C;
+      --accent:#6E9FDA; --accent-ink:#A9C8EE; --accent-wash:#18222F;
+      --warn:#E29384; --warn-wash:#2E1E1A;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#161513; --surface:#211F1C; --sunk:#1A1917;
+    --ink:#EEEAE3; --muted:#A39D93; --line:#35322C;
+    --accent:#6E9FDA; --accent-ink:#A9C8EE; --accent-wash:#18222F;
+    --warn:#E29384; --warn-wash:#2E1E1A;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;
+    font-size:var(--step); line-height:1.8;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:740px; margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:40px 72px;
+        display:flex; flex-direction:column; gap:34px}
+  h1{
+    font-family:"Shippori Mincho","Yu Mincho",serif; font-weight:600;
+    font-size:clamp(25px,5.6vw,34px); line-height:1.45; margin:0; text-wrap:balance;
+    letter-spacing:.01em;
+  }
+  .lede{margin:0; color:var(--muted); font-size:calc(var(--step) - .5px)}
+  .rule{height:3px; width:52px; background:var(--accent); border-radius:2px}
+  h2{
+    font-size:calc(var(--step) + 3px); margin:0 0 4px; font-weight:700;
+    display:flex; align-items:baseline; gap:10px; text-wrap:balance;
+  }
+  h2 .no{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.78em;
+    color:var(--accent-ink); letter-spacing:.06em; flex:none;
+  }
+  p{margin:0}
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:20px 18px; display:flex; flex-direction:column; gap:12px;
+  }
+  .tag{
+    align-self:flex-start; font-size:12px; font-weight:700; letter-spacing:.08em;
+    color:var(--accent-ink); background:var(--accent-wash);
+    border-radius:999px; padding:3px 11px; line-height:1.7;
+  }
+  .why{color:var(--muted); font-size:calc(var(--step) - 1px); margin:0}
+  .promptbox{position:relative}
+  pre{
+    margin:0; background:var(--sunk); border:1px solid var(--line); border-radius:8px;
+    padding:15px 14px; overflow-x:auto; white-space:pre-wrap; word-break:break-word;
+    font-family:inherit; font-size:calc(var(--step) - 1px); line-height:1.85;
+    -webkit-user-select:all; user-select:all;
+  }
+  .copy{
+    margin-top:9px; width:100%; min-height:46px; cursor:pointer;
+    font:inherit; font-weight:700; color:#fff; background:var(--accent);
+    border:none; border-radius:7px; letter-spacing:.03em;
+    transition:filter .15s ease;
+  }
+  .copy:hover{filter:brightness(1.07)}
+  .copy:focus-visible{outline:3px solid var(--accent-ink); outline-offset:2px}
+  .copy[data-done="1"]{background:var(--accent-ink)}
+  .note{
+    border-left:3px solid var(--accent); background:var(--accent-wash);
+    padding:13px 15px; border-radius:0 8px 8px 0; font-size:calc(var(--step) - 1px);
+  }
+  .note.warn{border-left-color:var(--warn); background:var(--warn-wash)}
+  .note p + p{margin-top:8px}
+  .ng{margin:0; padding-left:1.15em; display:flex; flex-direction:column; gap:5px;
+      font-size:calc(var(--step) - 1px)}
+  footer{color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:18px}
+  @media (prefers-reduced-motion: reduce){*{transition:none !important}}
+</style>
+<main class="wrap">
+  <header style="display:flex;flex-direction:column;gap:12px">
+    <div class="rule"></div>
+    <h1>「価格転嫁」の解説記事<br>画像プロンプト 4枚</h1>
+    <p class="lede">1枚ずつ「コピー」を押して、そのままGeminiに貼ってください。どれも全文です。継ぎ足しはありません。添付の画像は要りません。</p>
+  </header>
+
+  <section class="card">
+    <span class="tag">「そもそも『価格転嫁』とは」の箇条書きの直後（アイキャッチにも使う）</span>
+    <h2><span class="no">01</span>価格転嫁率とは？ 1万円のうち5,750円</h2>
+    <p class="why">記事の入口の図です。金額は3つだけにして、割り算の答え（57.5％）も指定しました。計算をさせないためです。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で6個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　　「価格転嫁率とは」
+左の箱　　　　　「コストが1万円上がった」
+右の箱の上の段　「値段に乗せられた 5,750円」
+右の箱の下の段　「会社がかぶった 4,250円」
+矢印の上　　　　「取引先と話し合う」
+下の帯　　　　　「この場合の価格転嫁率は57.5％」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：左に箱、中央に右向きの太い矢印を1本、右に箱。
+・左の箱：中に「コストが1万円上がった」を2行までで置く。
+・右の箱：横に2段に分ける。上の段と下の段の高さはほぼ同じ。
+　上の段に「値段に乗せられた 5,750円」、下の段に「会社がかぶった 4,250円」。
+・矢印のすぐ上に「取引先と話し合う」を1行で置く。矢印の中には文字を入れない。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で、大きく置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は紺色、文字は白。
+・左の箱は薄い灰色、文字は黒。
+・右の箱の上の段は紺色で文字は白。下の段は薄い橙色で文字は黒。
+・矢印は紺色、矢印の上の文字は黒。
+・下の帯は薄い水色、文字は紺色。
+
+【4】絵
+・左の箱の上に、小さな札束またはお金の袋の絵を1つだけ描いてよい。
+・それ以外の絵は描かない。人物は描かない。
+
+【5】描かないもの
+・上の6個にない文字、数字、記号。丸かっこと番号。
+・円グラフ、棒グラフ、パーセントの目盛り。
+・「％」を上の帯や箱の中に足すこと。％は下の帯の文字にだけある。
+・出典、官公庁名、団体名、調査結果、アンケートという文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する役所の建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「業種によって大きな差がある」の表の直後</span>
+    <h2><span class="no">02</span>業種で大きな差。トラック運送は37.6％</h2>
+    <p class="why">棒グラフにすると長さが崩れやすいので、同じ大きさの箱に数字を入れる形にしました。最下位のトラック運送だけ橙色です。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で6個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　「値上げを認めてもらえた割合」
+1つ目の箱　　「化学 72.6％」
+2つ目の箱　　「建設 55.9％」
+3つ目の箱　　「砕石など 53.7％」
+4つ目の箱　　「トラック運送 37.6％」
+下の帯　　　　「32業種の平均は57.5％」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：同じ大きさの箱を4つ、左から等間隔に並べる。
+　箱と箱のすき間は、箱1つの幅の1割。左右の端にも同じ余白。
+・それぞれの箱の中に、その箱の文字を2行で置く。
+　1行目に業種の名前、2行目に数字。数字は大きく、太く。
+・箱の大きさは4つとも同じにする。数字の大きさで箱の大きさや高さを変えない。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は紺色、文字は白。
+・1つ目の箱は薄い灰色で、文字は黒。
+・2つ目と3つ目の箱は紺色で、文字は白。
+・4つ目の箱だけ橙色で、文字は白。
+・下の帯は薄い水色、文字は紺色。
+
+【4】絵
+・2つ目の箱の上に小さなヘルメット、3つ目の箱の上に小さな石の山、
+　4つ目の箱の上に小さなトラックの絵を、それぞれ1つずつ描いてよい。
+・1つ目の箱の上には絵を描かない。それ以外の絵も描かない。人物は描かない。
+
+【5】描かないもの
+・上の6個にない文字、数字、記号。丸かっこと番号。
+・順位の数字（1位、16位など）、矢印。
+・棒グラフ、円グラフ、目盛り。箱の高さを数字に合わせて変えること。
+・出典、官公庁名、団体名、調査結果、アンケートという文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する役所の建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「役所との取引」の表の直後</span>
+    <h2><span class="no">03</span>役所が小さいほど、認めてもらいにくい</h2>
+    <p class="why">4つの役所を、左から右へ下がっていく階段で見せます。段の高さは「同じだけ下がる」とだけ指定し、数字の大きさには合わせません。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で6個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　「役所が小さいほど、値上げを認めてもらいにくい」
+1段目　　　 「国 59.5％」
+2段目　　　 「独立行政法人など 55.1％」
+3段目　　　 「都道府県 53.9％」
+4段目　　　 「市町村 51.5％」
+下の帯　　　「役所との取引の平均は52.7％」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：左から右へ、同じ幅の段を4つ並べた階段を描く。
+　左の1段目がいちばん高く、右へ行くほど同じだけ低くなる。
+　4段目がいちばん低い。段は4つだけ。
+・それぞれの段の上の面に、その段の文字を2行で置く。
+　1行目に役所の名前、2行目に数字。数字は大きく、太く。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は紺色、文字は白。
+・1段目から3段目は紺色、段の上の文字は白。
+・4段目の市町村だけ橙色、段の上の文字は白。
+・下の帯は薄い水色、文字は紺色。
+
+【4】絵
+・階段以外の絵は描かない。人物、建物、地図は描かない。
+
+【5】描かないもの
+・上の6個にない文字、数字、記号。丸かっこと番号。
+・5段目、矢印、目盛り、グラフの軸。
+・段の高さを数字の大きさに合わせること。
+・出典、官公庁名、団体名、調査結果、アンケートという文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する役所の建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「石名坂として」の最後の段落の直後（「まとめ」の見出しの前）</span>
+    <h2><span class="no">04</span>3つの立場で、根拠を見せて話し合う</h2>
+    <p class="why">石名坂の3つの立場を、絵と短い言葉で並べます。会社名やロゴは入れません。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で5個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　　「根拠を見せて、話し合って決める」
+左の絵の下　　　「市の工事を請ける」
+真ん中の絵の下　「砕石を売る」
+右の絵の下　　　「運送を頼む」
+下の帯　　　　　「頼む側も、頼まれる側も」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：同じ大きさの丸い枠を3つ、左から等間隔に並べる。
+・左の丸の中：黄色いヘルメットと、道路工事の三角コーンの絵。
+・真ん中の丸の中：灰色の砕石の山と、小さなショベルの絵。
+・右の丸の中：横から見たダンプカーの絵を1台。
+・それぞれの丸のすぐ下に、その絵の下の文字を1行で置く。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は紺色、文字は白。
+・3つの丸は薄い水色の地に、紺色のふち。
+・絵はやさしい色づかいのイラスト。写真のようにしない。
+・丸の下の文字は黒。
+・下の帯は薄い水色、文字は紺色。
+
+【4】絵
+・絵は丸の中の3つだけ。人物は描かない。
+・ダンプカーに会社名、文字、ナンバーを描かない。
+
+【5】描かないもの
+・上の5個にない文字、数字、記号。丸かっこと番号。
+・金額、パーセント、矢印。
+・出典、官公庁名、団体名、調査結果、アンケートという文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する役所の建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="note" style="display:flex;flex-direction:column;gap:8px">
+    <p><strong>受け取ったら、拡大して1字ずつ確かめてください。</strong></p>
+    <p>とくに見るところ：数字（01の1万円・5,750円・4,250円・57.5％、02の72.6・55.9・53.7・37.6、03の59.5・55.1・53.9・51.5）が正しい場所にあるか。02の箱の大きさが4つとも同じか。03の階段が4段で、右へ下がっているか。勝手に足された数字や順位がないか。</p>
+    <p>右下のキラキラした印は、Geminiが自動で入れる透かしです。消さずにそのまま使います。</p>
+  </section>
+</main>
+<script>
+(function(){
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pre = btn.parentNode.querySelector('pre');
+      if(!pre) return;
+      var text = pre.textContent;
+      var done = function(ok){
+        btn.textContent = ok ? 'コピーしました' : '枠をタップして選択してください';
+        btn.dataset.done = ok ? '1' : '';
+        setTimeout(function(){ btn.textContent='コピー'; btn.dataset.done=''; }, 2200);
+      };
+      try{
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){done(true);}, function(){done(false);});
+          return;
+        }
+      }catch(e){}
+      try{
+        var sel = window.getSelection(), r = document.createRange();
+        r.selectNodeContents(pre); sel.removeAllRanges(); sel.addRange(r);
+        done(document.execCommand && document.execCommand('copy'));
+      }catch(e){ done(false); }
+    });
+  });
+})();
+</script>
