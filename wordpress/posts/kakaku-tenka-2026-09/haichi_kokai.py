@@ -20,7 +20,9 @@ GAZOU = {
   '02': (6527, u'<!-- wp:paragraph {"fontSize":"medium"} -->\n<p class="has-medium-font-size">建設と砕石は、半年前より',
          u'業種別の、値上げを認めてもらえた割合。化学72.6％、建設55.9％、砕石など53.7％、トラック運送37.6％。全体の平均は57.5％。',
          u'建設と砕石は真ん中あたり。トラック運送は32業種の中で下から3番目です。', False),
-  # 03: 目印 u'<!-- wp:paragraph {"fontSize":"medium"} -->\n<p class="has-medium-font-size">国から市町村へと'
+  '03': (6529, u'<!-- wp:paragraph {"fontSize":"medium"} -->\n<p class="has-medium-font-size">国から市町村へと',
+         u'発注した役所ごとの、値上げを認めてもらえた割合を、右へ下がる4段の階段で示した図。国59.5％、独立行政法人など55.1％、都道府県53.9％、市町村51.5％。役所との取引の平均は52.7％。',
+         u'国から市町村へ、役所が小さくなるほど割合が下がります。', False),
   # 04: 目印 u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">まとめ'
 }
 
