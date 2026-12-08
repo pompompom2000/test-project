@@ -23,7 +23,9 @@ GAZOU = {
   '03': (6529, u'<!-- wp:paragraph {"fontSize":"medium"} -->\n<p class="has-medium-font-size">国から市町村へと',
          u'発注した役所ごとの、値上げを認めてもらえた割合を、右へ下がる4段の階段で示した図。国59.5％、独立行政法人など55.1％、都道府県53.9％、市町村51.5％。役所との取引の平均は52.7％。',
          u'国から市町村へ、役所が小さくなるほど割合が下がります。', False),
-  # 04: 目印 u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">まとめ'
+  '04': (6531, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">まとめ',
+         u'石名坂の3つの立場を示した図。ヘルメットと三角コーンの絵に「市の工事を請ける」、砕石の山とショベルの絵に「砕石を売る」、ダンプカーの絵に「運送を頼む」。上に「根拠を見せて、話し合って決める」、下に「頼む側も、頼まれる側も」。',
+         u'工事、砕石、運送。石名坂は、頼む側と頼まれる側の両方に立っています。', False),
 }
 
 def yobu(p, obj=None):
