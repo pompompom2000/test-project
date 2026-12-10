@@ -1,0 +1,35 @@
+{
+ "scores": {
+  "performance": 48,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 100
+ },
+ "metrics": {
+  "first-contentful-paint": "3.2 s",
+  "largest-contentful-paint": "10.5 s",
+  "total-blocking-time": "590 ms",
+  "cumulative-layout-shift": "0",
+  "speed-index": "6.5 s",
+  "server-response-time": "Root document took 650 ms"
+ },
+ "renderBlocking": [
+  [
+   "react-dom.min.js",
+   50221,
+   391
+  ],
+  [
+   "autoptimize_single_9a045f0bde9d64e7cb1a376a6c468929.js",
+   1640,
+   391
+  ],
+  [
+   "autoptimize_single_db7dc70bf1d1ec205b8358353501f00d.css?r=17",
+   4990,
+   391
+  ]
+ ],
+ "version": "12.8.2",
+ "fetchTime": "2026-12-10T09:49:23.164Z"
+}

@@ -1,0 +1,254 @@
+<title>石名坂サイト 6回目の点検</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  /* 配置：1列の読み物。表は枠の中で横スクロール。月ごとの本数は横棒 */
+  :root{
+    --paper:#F2F3F1; --surface:#FFFFFF; --sunk:#E9EBE7;
+    --ink:#23262A; --muted:#656B6F; --line:#D4D8D3;
+    --accent:#1F5E8A; --accent-ink:#164567; --accent-wash:#E2ECF4;
+    --bad:#9A2E24; --bad-wash:#F8E6E3; --mid:#8A5A12; --mid-wash:#F7EBD6; --good:#2B6B3F; --good-wash:#E1F0E5;
+    --bar:#1F5E8A; --bar-hi:#9A2E24;
+    --step:clamp(15px,1.4vw,16px);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#15171A; --surface:#1F2226; --sunk:#191B1E; --ink:#ECEDEA; --muted:#A4A9AD; --line:#353A40;
+      --accent:#6FAEDC; --accent-ink:#A9D0EC; --accent-wash:#1C2A36;
+      --bad:#E39A90; --bad-wash:#2F1F1C; --mid:#E0B36A; --mid-wash:#2E2619; --good:#8CCB9E; --good-wash:#1B2B20;
+      --bar:#6FAEDC; --bar-hi:#E39A90; color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#15171A; --surface:#1F2226; --sunk:#191B1E; --ink:#ECEDEA; --muted:#A4A9AD; --line:#353A40;
+    --accent:#6FAEDC; --accent-ink:#A9D0EC; --accent-wash:#1C2A36;
+    --bad:#E39A90; --bad-wash:#2F1F1C; --mid:#E0B36A; --mid-wash:#2E2619; --good:#8CCB9E; --good-wash:#1B2B20;
+    --bar:#6FAEDC; --bar-hi:#E39A90; color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;font-size:var(--step);line-height:1.8;-webkit-text-size-adjust:100%}
+  .wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:36px 72px;display:flex;flex-direction:column;gap:30px}
+  h1{font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:600;font-size:clamp(24px,5.4vw,33px);line-height:1.45;margin:0;text-wrap:balance}
+  h2{font-size:calc(var(--step) + 4px);margin:0;font-weight:700;text-wrap:balance;padding-left:12px;border-left:4px solid var(--accent)}
+  h3{font-size:calc(var(--step) + 1px);margin:0;font-weight:700}
+  p{margin:0}
+  .lede{color:var(--muted)}
+  .rule{height:3px;width:52px;background:var(--accent);border-radius:2px}
+  section{display:flex;flex-direction:column;gap:14px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+  .top3{display:grid;gap:12px}
+  .top3 .card{border-top:4px solid var(--bad)}
+  .top3 .card.m{border-top-color:var(--mid)}
+  .top3 .card.g{border-top-color:var(--good)}
+  .tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:calc(var(--step) - 1px)}
+  th,td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;line-height:1.6}
+  th{background:var(--sunk);font-weight:700;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td.n,th.n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:1px 10px;line-height:1.7;white-space:nowrap}
+  .bad{background:var(--bad-wash);color:var(--bad)} .mid{background:var(--mid-wash);color:var(--mid)} .good{background:var(--good-wash);color:var(--good)} .info{background:var(--accent-wash);color:var(--accent-ink)}
+  ul,ol{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:5px}
+  .note{border-left:3px solid var(--accent);background:var(--accent-wash);padding:12px 14px;border-radius:0 8px 8px 0;display:flex;flex-direction:column;gap:6px}
+  .mail{background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap;font-size:calc(var(--step) - 1px);line-height:1.8}
+  .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+  .kpi div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+  .kpi b{display:block;font-size:1.45em;line-height:1.3;font-variant-numeric:tabular-nums}
+  .kpi span{color:var(--muted);font-size:13px}
+  .bars{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+  .bars .r{display:grid;grid-template-columns:5.2em 1fr 2.4em;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums}
+  .bars .r span:first-child{color:var(--muted)}
+  .bars .r span:last-child{text-align:right}
+  .bars i{display:block;height:12px;background:var(--bar);border-radius:0 3px 3px 0;min-width:2px}
+  .bars i.hi{background:var(--bar-hi)}
+  small{color:var(--muted)}
+  a{color:var(--accent-ink)}
+</style>
+
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:12px">
+    <small>石名坂のホームページ</small>
+    <h1>6回目の点検（2026年12月10日）</h1>
+    <div class="rule"></div>
+    <p class="lede">前回（11月19日）から3週間後の点検です。公開中の177ページ（この間に増えた記事3本を含む）をすべて取り直し、今日のWordPressの更新のあとで、安全面・速さ・読まれ方がどう変わったかを見ました。読むだけの調べ方で、ログインの試行や書き込みはしていません。</p>
+  </header>
+
+  <section>
+    <h2>先に、言葉の説明</h2>
+    <div class="tbl"><table>
+      <tr><th>この報告書の言葉</th><th>意味</th></tr>
+      <tr><td>プラグイン</td><td>WordPressに足して使う部品。フォーム、検索向けの設定、チャットボットなど</td></tr>
+      <tr><td>メモリの上限</td><td>サーバーが1回の処理に使ってよい作業場所の広さ。足りないと処理が途中で止まる</td></tr>
+      <tr><td>閲覧数</td><td>各記事の下に出ている「Views:」の数。検索ロボットの訪問も混ざるので、比べ合わせる目安として使う</td></tr>
+      <tr><td>アイキャッチ／SNS用の画像</td><td>記事の見出し画像。LINEやXでリンクを貼ったときにも出る</td></tr>
+      <tr><td>守りの見出し（HTTPヘッダ）</td><td>ページを送るときに一緒に付ける「取扱いの注意書き」。偽ページへの重ね表示などを防ぐ</td></tr>
+      <tr><td>DMARC</td><td>会社のメールアドレスをかたった迷惑メールを、受け取る側が見分けるための1行。DNS（お名前.com）に書く</td></tr>
+      <tr><td>Lighthouse</td><td>Googleが配っている、ページの速さや見やすさを採点する道具。100点満点。1回ごとに数点ぶれる</td></tr>
+      <tr><td>キャッシュ</td><td>一度読んだものを手元に取っておく仕組み。あると2回目以降が速い</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>まず、この3つ</h2>
+    <div class="top3">
+      <div class="card g">
+        <span class="tag good">良くなった</span>
+        <h3>WordPressは最新の7.2、プラグインもすべて最新です</h3>
+        <p>今日の更新で、WordPress本体は7.2になりました。プラグイン8本もすべて最新で、この3週間に5本が新しくなっています。見積りのページで使っているフォームの部品（Forminator）も最新の1.58.6です。</p>
+        <p>更新の途中でメモリが足りずに止まった件は、更新そのものは最後まで済んでいて、どのページも正常に開いています。ただ、上限が128MBのままなので、次の更新でも止まるおそれがあります。<b>上限を256MBに上げること</b>と、<b>エラーの中身を画面に出さないこと</b>を制作会社に頼んでください。</p>
+      </div>
+      <div class="card m">
+        <span class="tag mid">6週間 止まっています</span>
+        <h3>PHPの欠陥：カゴヤのプランとPHPの版の確認がまだです</h3>
+        <p>10月の重大な欠陥について、カゴヤの案内は10月31日のままです。「レンタルサーバープラン」は修正済みで、「共用サーバー」などは応急の対策だけ、という状況は変わっていません。</p>
+        <p>コントロールパネルで <b>契約情報のプラン名</b> と <b>Webサイト → PHP → PHPバージョン変更</b> の版を見て、教えてください。メモリの上限の件も、同じ画面のPHPの設定に関わります。</p>
+      </div>
+      <div class="card">
+        <span class="tag bad">投稿のペース</span>
+        <h3>読まれ方は伸びています。記事の数は月2本に減ったままです</h3>
+        <p>この3週間で、閲覧数は合計で約1万7千増えました。1日あたり約800です。伸びたのは「砕石価格表」と「土木のきほん」、それに7月の「法令・制度」の解説です。</p>
+        <p>一方、新しい記事は10月から毎月2本です。いちばん読まれる「土木のきほん」は6月8日から止まっています。<b>1月の砕石価格表の2027年版</b>と、<b>「土木のきほん」の再開</b>が、いちばん効く使い道です。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>前回（11月19日）からの変化</h2>
+    <div class="tbl"><table>
+      <tr><th>項目</th><th>11月19日</th><th>12月10日</th><th>判定</th></tr>
+      <tr><td>ページ数と状態</td><td>174ページ すべて正常</td><td>177ページ すべて正常（記事3本を追加）</td><td><span class="tag good">良</span></td></tr>
+      <tr><td>WordPress本体</td><td>7.1.5（最新）</td><td>7.2（最新）</td><td><span class="tag good">良</span></td></tr>
+      <tr><td>プラグイン</td><td>8本すべて最新</td><td>8本すべて最新。5本が更新済み（AI Engine 4.0.0、AIOSEO 5.0.6.2、Autoptimize 3.1.18、Easy Accordion 3.2.3、EWWW 8.9.4）</td><td><span class="tag good">良</span></td></tr>
+      <tr><td>見積りフォームの部品（Forminator）</td><td>未確認</td><td>1.58.6（最新）。見積りページは正常</td><td><span class="tag good">良</span></td></tr>
+      <tr><td>遠隔操作の古い入口（XML-RPC）／投稿者名の漏れ</td><td>閉じている</td><td>閉じている</td><td><span class="tag good">良</span></td></tr>
+      <tr><td>お問い合わせのロボット対策</td><td>あり</td><td>あり</td><td><span class="tag good">良</span></td></tr>
+      <tr><td>メモリの上限</td><td>未確認</td><td>128MB。更新中に足りなくなった（今日）</td><td><span class="tag mid">要対応</span></td></tr>
+      <tr><td>エラーの中身の画面表示</td><td>見えなかった</td><td>更新中のエラーで、サーバー内の置き場所が画面に出た</td><td><span class="tag mid">要対応</span></td></tr>
+      <tr><td>PHPの欠陥（プラン確認）</td><td>未確認</td><td>未確認</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>守りの見出し（HTTPヘッダ5本）</td><td>0本</td><td>0本</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>ブラウザのキャッシュ期間</td><td>なし（29件）</td><td>なし（29件）</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>メールのなりすまし対策（DMARC）</td><td>なし</td><td>なし</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>ログイン画面の場所</td><td>既定の場所</td><td>既定の場所</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>REST遮断の文言「TEST12345」</td><td>残っている</td><td>残っている</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>404ページの題名（サイト名が空）</td><td>空</td><td>空</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>テーマの細かい点（xmlns の https／フッターのロゴの代替テキスト／事業者情報の社名）</td><td>未（174ページ）</td><td>未（177ページ）</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>プライバシーポリシーの社名</td><td>全角空白2</td><td>全角空白2</td><td><span class="tag mid">未</span></td></tr>
+      <tr><td>記事の著者の表示名</td><td>管理用石名坂 145、echnaadmin 1</td><td>変わらず</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>SNS用画像のないページ</td><td>14</td><td>15（11月26日の適正原価の記事が増えた）</td><td><span class="tag mid">未</span></td></tr>
+      <tr><td>Xのカード／代替テキストのない画像</td><td>なし／48枚</td><td>変わらず</td><td><span class="tag bad">未</span></td></tr>
+      <tr><td>古い横向きの認定書画像（メディア6491）</td><td>残っている</td><td>残っている</td><td><span class="tag mid">未</span></td></tr>
+      <tr><td>速さ（Lighthouse・スマホ）</td><td>性能55</td><td>性能48と59（2回測定）</td><td><span class="tag mid">同じ</span></td></tr>
+      <tr><td>見やすさ・ルール・検索向け</td><td>100／100／100</td><td>100／100／100</td><td><span class="tag good">良</span></td></tr>
+      <tr><td>広告スクリプトのあるページ</td><td>165／174</td><td>168／177</td><td><span class="tag info">同じ</span></td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>読まれ方の分析（この3週間）</h2>
+    <p>各記事の下の閲覧数を、前回と今回で比べました。合計は <b>138,486 から 155,598</b> に増えています。</p>
+    <h3>この3週間で伸びた記事</h3>
+    <div class="tbl"><table>
+      <tr><th class="n">増えた数</th><th>棚</th><th>題名</th></tr>
+      <tr><td class="n">+401</td><td>砕石販売</td><td>【2026年最新】盛岡の砕石価格表｜4t・3tダンプ配達料金</td></tr>
+      <tr><td class="n">+364</td><td>土木のきほん</td><td>測量でオートレベルを使った高さの測り方</td></tr>
+      <tr><td class="n">+286</td><td>法令・制度</td><td>「予算編成」何が変わる？骨太方針2026</td></tr>
+      <tr><td class="n">+278</td><td>土木のきほん</td><td>砕石の単位「㎥（立米）」とは？</td></tr>
+      <tr><td class="n">+271</td><td>土木のきほん</td><td>ヘロンの公式の覚え方と計算例</td></tr>
+      <tr><td class="n">+256</td><td>法令・制度</td><td>「建設業法改正」2026年本格施行とは？</td></tr>
+      <tr><td class="n">+241</td><td>法令・制度</td><td>日本の「潜在成長率」はなぜ低い？</td></tr>
+      <tr><td class="n">+240</td><td>土木のきほん</td><td>現場密度試験（砂置換法）とは？</td></tr>
+    </table></div>
+    <h3>棚ごとの伸び（1本あたり、3週間）</h3>
+    <div class="tbl"><table>
+      <tr><th>棚</th><th class="n">本数</th><th class="n">1本あたり</th></tr>
+      <tr><td>法令・制度</td><td class="n">6</td><td class="n">+202</td></tr>
+      <tr><td>土木のきほん</td><td class="n">15</td><td class="n">+172</td></tr>
+      <tr><td>砕石販売</td><td class="n">16</td><td class="n">+153</td></tr>
+      <tr><td>除雪・排雪</td><td class="n">6</td><td class="n">+114</td></tr>
+      <tr><td>運送・物流法令</td><td class="n">27</td><td class="n">+97</td></tr>
+      <tr><td>施工実績</td><td class="n">23</td><td class="n">+89</td></tr>
+      <tr><td>コラム</td><td class="n">27</td><td class="n">+88</td></tr>
+      <tr><td>防災・環境</td><td class="n">36</td><td class="n">+78</td></tr>
+    </table></div>
+    <p>「法令・制度」は7月の骨太方針と建設業法の解説が伸びて、1本あたりでいちばんになりました。年度末に向けて、国の予算や制度の話を調べる人が増える時期です。除雪の棚も、季節に入って伸び始めています。</p>
+    <h3>新しい3本の立ち上がり</h3>
+    <ul>
+      <li>適正原価の続報（11月26日）：14日で281。1日あたり約20で、出だしは良い方です。ただし画像が1枚もなく、SNS用の画像もありません。</li>
+      <li>価格転嫁の解説（12月8日）：2日で55。図4枚入り。</li>
+      <li>交通安全講習会（12月10日）：公開当日で19。</li>
+    </ul>
+    <h3>1月にやると効くこと</h3>
+    <ul>
+      <li><b>砕石価格表を「2027年最新」に</b>。この3週間でいちばん伸びた記事で、問い合わせにいちばん近い記事です。年が明けると題名の「2026年最新」が古く見えます。</li>
+      <li><b>「土木のきほん」を再開</b>。6月8日から止まっています。題材の案（土量の変化率、締固め度、のり面勾配の読み方など）は前回の報告書にあります。</li>
+      <li><b>除雪の料金の記事を今シーズン向けに確かめる</b>。季節の伸びが始まっています。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>速さの詳しい値</h2>
+    <div class="kpi">
+      <div><b>48・59</b><span>性能（2回測定、前回55）</span></div>
+      <div><b>10.3〜10.5秒</b><span>最大の絵が出るまで（前回9.1秒）</span></div>
+      <div><b>230〜590ms</b><span>描画前の処理（前回410ms）</span></div>
+      <div><b>0</b><span>表示のずれ。良い</span></div>
+    </div>
+    <div class="tbl"><table>
+      <tr><th>ページ（スマホ）</th><th class="n">最初の応答</th><th class="n">最大の絵</th><th class="n">量</th><th class="n">回数</th></tr>
+      <tr><td>トップ</td><td class="n">1.3秒</td><td class="n">3.5秒</td><td class="n">2,901KB</td><td class="n">74</td></tr>
+      <tr><td>交通安全講習会の記事</td><td class="n">1.0秒</td><td class="n">2.6秒</td><td class="n">2,872KB</td><td class="n">71</td></tr>
+      <tr><td>砕石販売</td><td class="n">0.7秒</td><td class="n">2.1秒</td><td class="n">2,820KB</td><td class="n">65</td></tr>
+    </table></div>
+    <p>点数は2回で11点ぶれていて、前回とほぼ同じと見ています。トップの量が前回より約1MB少なく見えるのは、自動再生の動画を今回は途中までしか測れなかったためです。良くなったわけではありません。</p>
+    <p>チャットボットの本体（chatbot.js）は、画面を触るまで読まない形になっていました。一方で、その土台の部品（react、react-dom）と jQuery は、いまもページの頭で描画を止める形で読み込まれています。<b>この3本も後回しにすれば、点数が上がる見込みです。</b>直す順番は前回と同じで、（1）ブラウザのキャッシュ期間（効果は約1MB）、（2）Googleフォントを絞る、（3）react・react-dom・jQueryを後回しに、（4）画像の形式と大きさ（約600KB）、（5）トップの動画、です。</p>
+  </section>
+
+  <section>
+    <h2>やることの振り分け</h2>
+    <h3>A. 私が直せるもの（言っていただければやります）</h3>
+    <ul>
+      <li>適正原価の続報（11月26日）に画像を入れる。画像プロンプトを出し、画像をいただければ配置します。SNS用の画像のないページが1つ減ります</li>
+      <li>1月に、砕石価格表の2027年版の下書き（値段の確認は藤原さんに）</li>
+      <li>「土木のきほん」の新しい記事の下書き</li>
+    </ul>
+    <h3>B. 藤原さんが確かめる（5分）</h3>
+    <ul>
+      <li>カゴヤのコントロールパネルで、プラン名（契約情報）とPHPの版（Webサイト → PHP → PHPバージョン変更）</li>
+    </ul>
+    <h3>C. 制作会社に頼むもの</h3>
+    <div class="mail">前回までにお願いした件のうち、次の点が引き続き残っています。
+2. セキュリティ用のHTTPヘッダ5本
+3. ブラウザキャッシュの期間
+4. テーマの修正（xmlns、フッターのalt、GeneralContractorの社名、404の題名、Googleフォントの絞り込み）
+5. REST API の遮断メッセージの「TEST12345」
+6. チャットボットについて、chatbot.js の後回しは確認しました。ありがとうございます。土台の react・react-dom と jQuery も、後回しにできないかご検討ください。
+7. PHPの脆弱性について、カゴヤの契約が「共用サーバー」の場合は、レンタルサーバープランへの変更の見積もり
+追加で2点お願いします。
+8. 12月10日のWordPress更新中に「Allowed memory size of 134217728 bytes exhausted」で止まりました。PHPのメモリ上限（memory_limit）を256MBに上げてください。
+9. そのエラーの内容（サーバー内の置き場所を含む）が画面に表示されました。画面には出さず、ログにだけ残す設定にしてください。</div>
+    <h3>D. 管理画面でご自身でできるもの</h3>
+    <ul>
+      <li>プラグインの更新は、1つずつ行う（メモリの上限を上げてもらうまで）</li>
+      <li>SiteGuard「ログインページ変更」をオン（新しい住所を必ず控える）</li>
+      <li>ユーザー「管理用石名坂」「echnaadmin」の表示名を「株式会社 石名坂」に</li>
+      <li>プライバシーポリシーの社名の全角空白2か所を半角に</li>
+      <li>メディアの横向きの古い認定書画像（ID 6491）を削除</li>
+      <li>ai-agent のアプリケーションパスワードを取り消す（作業が終わったら）</li>
+    </ul>
+    <h3>E. DNS（お名前.com）</h3>
+    <ul><li>DMARC の1行（3回目の報告書に値があります）</li></ul>
+  </section>
+
+  <section>
+    <h2>調べ方と限界</h2>
+    <ul>
+      <li>サイトマップの177ページをすべて取得（応答ヘッダも保存）。書き込み・ログイン試行・総当たりはしていません。</li>
+      <li>メモリの上限とエラー表示は、藤原さんが受け取ったエラーの文面から判断しました。サーバーの設定そのものは外からは見えません。</li>
+      <li>閲覧数は各記事に表示されている数取りの値です。Googleアナリティクスの数は見ていません。</li>
+      <li>速さの採点は Lighthouse 12.8（スマホ・遅い回線の模擬）を2回、12月10日 9時台（世界時）。</li>
+      <li>使った道具と結果の控え：wordpress/docs/tenken6/。前回の報告書：wordpress/docs/tenken5/houkoku.html</li>
+    </ul>
+  </section>
+</div>

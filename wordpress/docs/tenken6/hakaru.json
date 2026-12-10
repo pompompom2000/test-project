@@ -1,0 +1,254 @@
+{
+ "home": {
+  "url": "https://www.ishinazaka.co.jp/",
+  "loadMs": 4282,
+  "ttfb": 1346.2999999999884,
+  "dcl": 3206.6999999999825,
+  "load": 4276.6999999999825,
+  "lcp": 3544,
+  "cls": 0,
+  "h1": 1,
+  "imgs": 9,
+  "fontPx": "16px",
+  "docH": 7074,
+  "scrollW": 412,
+  "vw": 412,
+  "tapSmall": 13,
+  "requests": 74,
+  "totalKB": 2901,
+  "byType": {
+   "stylesheet": [
+    8,
+    479
+   ],
+   "script": [
+    23,
+    1093
+   ],
+   "document": [
+    1,
+    122
+   ],
+   "image": [
+    10,
+    847
+   ],
+   "font": [
+    28,
+    340
+   ],
+   "media": [
+    3,
+    20
+   ],
+   "fetch": [
+    1,
+    0
+   ]
+  },
+  "big": [
+   [
+    "590KB",
+    "script",
+    "https://www.googletagmanager.com/gtag/js?id=GT-KTBLXM35"
+   ],
+   [
+    "328KB",
+    "stylesheet",
+    "https://fonts.googleapis.com/css?family=Zen+Maru+Gothic:400,700,900&display=swap"
+   ],
+   [
+    "241KB",
+    "image",
+    "/common/files/uploads/2026/05/1000006838.webp"
+   ],
+   [
+    "168KB",
+    "image",
+    "/common/files/uploads/2026/05/1000006843.webp"
+   ]
+  ],
+  "third": {
+   "fonts.googleapis.com": 1,
+   "fonts.gstatic.com": 28,
+   "www.googletagmanager.com": 1,
+   "www.google-analytics.com": 1
+  },
+  "errors": [],
+  "failed": [
+   "https://www.ishinazaka.co.jp/common/files/uploads/2026/05/gemini_generated_video_5544ef32.mp4 net::ERR_ABORTED",
+   "https://www.ishinazaka.co.jp/common/files/uploads/2026/05/gemini_generated_video_5544ef32.mp4 net::ERR_ABORTED"
+  ],
+  "horizontalScroll": false
+ },
+ "kiji": {
+  "url": "https://www.ishinazaka.co.jp/kotsu-anzen-kurokawa-1210/",
+  "loadMs": 2558,
+  "ttfb": 1035.2000000000116,
+  "dcl": 2426.100000000006,
+  "load": 2554.7000000000116,
+  "lcp": 2572,
+  "cls": 0,
+  "h1": 1,
+  "imgs": 4,
+  "fontPx": "16px",
+  "docH": 9936,
+  "scrollW": 412,
+  "vw": 412,
+  "tapSmall": 15,
+  "requests": 71,
+  "totalKB": 2872,
+  "byType": {
+   "document": [
+    5,
+    135
+   ],
+   "stylesheet": [
+    6,
+    473
+   ],
+   "script": [
+    26,
+    1830
+   ],
+   "image": [
+    5,
+    88
+   ],
+   "font": [
+    27,
+    328
+   ],
+   "xhr": [
+    1,
+    18
+   ],
+   "fetch": [
+    1,
+    0
+   ]
+  },
+  "big": [
+   [
+    "590KB",
+    "script",
+    "https://www.googletagmanager.com/gtag/js?id=GT-KTBLXM35"
+   ],
+   [
+    "528KB",
+    "script",
+    "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612070101/sh"
+   ],
+   [
+    "328KB",
+    "stylesheet",
+    "https://fonts.googleapis.com/css?family=Zen+Maru+Gothic:400,700,900&display=swap"
+   ],
+   [
+    "165KB",
+    "script",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-831"
+   ]
+  ],
+  "third": {
+   "pagead2.googlesyndication.com": 4,
+   "www.googletagmanager.com": 1,
+   "googleads.g.doubleclick.net": 2,
+   "fonts.googleapis.com": 1,
+   "fonts.gstatic.com": 27,
+   "ep1.adtrafficquality.google": 2,
+   "ep2.adtrafficquality.google": 3,
+   "www.google.com": 1,
+   "www.google-analytics.com": 1
+  },
+  "errors": [],
+  "failed": [],
+  "horizontalScroll": false
+ },
+ "saiseki": {
+  "url": "https://www.ishinazaka.co.jp/saiseki-hanbai/",
+  "loadMs": 2758,
+  "ttfb": 732.6000000000058,
+  "dcl": 2039.1000000000058,
+  "load": 2754.2999999999884,
+  "lcp": 2096,
+  "cls": 0,
+  "h1": 1,
+  "imgs": 25,
+  "fontPx": "16px",
+  "docH": 18953,
+  "scrollW": 412,
+  "vw": 412,
+  "tapSmall": 19,
+  "requests": 65,
+  "totalKB": 2820,
+  "byType": {
+   "stylesheet": [
+    6,
+    473
+   ],
+   "document": [
+    1,
+    164
+   ],
+   "script": [
+    22,
+    1052
+   ],
+   "font": [
+    27,
+    341
+   ],
+   "image": [
+    8,
+    790
+   ],
+   "fetch": [
+    1,
+    0
+   ]
+  },
+  "big": [
+   [
+    "590KB",
+    "script",
+    "https://www.googletagmanager.com/gtag/js?id=GT-KTBLXM35"
+   ],
+   [
+    "328KB",
+    "stylesheet",
+    "https://fonts.googleapis.com/css?family=Zen+Maru+Gothic:400,700,900&display=swap"
+   ],
+   [
+    "221KB",
+    "image",
+    "/common/files/uploads/2025/11/PXL_20251126_075740491-1153x1536.png.webp"
+   ],
+   [
+    "206KB",
+    "image",
+    "/common/files/uploads/2026/05/Gemini_Generated_Image_m6cuz2m6cuz2m6cu-1536x838.w"
+   ],
+   [
+    "164KB",
+    "document",
+    "/saiseki-hanbai/"
+   ],
+   [
+    "155KB",
+    "image",
+    "/common/files/uploads/2026/04/1775539219598_260407143021.png.webp"
+   ]
+  ],
+  "third": {
+   "fonts.googleapis.com": 1,
+   "www.googletagmanager.com": 1,
+   "fonts.gstatic.com": 27,
+   "www.google-analytics.com": 1,
+   "scdn.line-apps.com": 1
+  },
+  "errors": [],
+  "failed": [],
+  "horizontalScroll": false
+ }
+}
