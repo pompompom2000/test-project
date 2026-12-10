@@ -14,7 +14,9 @@ PID = 6533
 SLUG = 'kotsu-anzen-kurokawa-1210'
 # 番号: (メディアID, 直前に差し込む目印, 代替テキスト, キャプション, アイキャッチにするか)
 GAZOU = {
-  # '01': (メディアID, u'目印', u'代替テキスト', u'キャプション', True),
+  '01': (6538, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">生活道路は「標識がなければ30km/h」に',
+         u'交通安全講習会の会場のようす。前方で講師が話し、30人ほどの参加者が机に配られた資料を見ながら聞いている。参加者の顔はぼかしている。',
+         u'盛岡東警察署 見前幹部交番の佐々木所長による講義のようす（令和8年12月9日）', True),
 }
 
 def yobu(p, obj=None):
