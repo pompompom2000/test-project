@@ -18,7 +18,9 @@ GAZOU = {
   '01': (6551, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">そもそも「GX」と、この資料は何か',
          u'国のGX投資戦略がどの仕事に関わるかを示す図。建設、採石、砂利、運送の4つの絵が並び、下に「二酸化炭素を減らしながら、仕事を続ける」。',
          u'建設・採石・砂利・運送。国のGX投資戦略は、この4つの仕事にも関わってきます。', True),
-  # '02': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：公共工事で「グリーン鉄」を使っていく', ..., False),
+  '02': (6553, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：公共工事で「グリーン鉄」を使っていく',
+         u'二酸化炭素にだんだんお金がかかる仕組みを、右へ上がる3段の階段で示した図。2026年度は排出量の取引、2028年度は燃料に賦課金、2033年度は排出枠を有料に。最初は軽く、少しずつ引き上げ。',
+         u'2028年度からの燃料への賦課金が、ダンプや重機の燃料代に関わってきます。', False),
   # '03': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：工事が増えそうな分野', ..., False),
   # '04': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">運送業：トラックの電動化', ..., False),
 }
