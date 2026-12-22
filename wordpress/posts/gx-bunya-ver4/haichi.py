@@ -14,7 +14,11 @@ PID = 6548
 SLUG = 'gx-bunya-betsu-toushi-ver4'
 # 番号: (メディアID, 直前に差し込む目印, 代替テキスト, キャプション, アイキャッチにするか)
 GAZOU = {
-  # '01': (メディアID, u'目印', u'代替テキスト', u'キャプション', True),
+  # 画像を受け取ったら、メディアIDと説明を入れて有効にする。目印は記事の中にちょうど1回ずつあることを確かめ済み（12月22日）
+  # '01': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">そもそも「GX」と、この資料は何か', ..., True),
+  # '02': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：公共工事で「グリーン鉄」を使っていく', ..., False),
+  # '03': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：工事が増えそうな分野', ..., False),
+  # '04': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">運送業：トラックの電動化', ..., False),
 }
 
 def yobu(p, obj=None):

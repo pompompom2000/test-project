@@ -1,0 +1,358 @@
+<title>GX投資戦略の画像プロンプト</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --paper:#F1F1EE; --surface:#FFFFFF; --sunk:#E8E7E2;
+    --ink:#262421; --muted:#6C6960; --line:#D6D4CD;
+    --accent:#1F4E86; --accent-ink:#163A66; --accent-wash:#E2EAF5;
+    --warn:#8A3B2E; --warn-wash:#F7E7E3;
+    --step:clamp(15px,1.4vw,16px);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#161513; --surface:#211F1C; --sunk:#1A1917;
+      --ink:#EEEAE3; --muted:#A39D93; --line:#35322C;
+      --accent:#6E9FDA; --accent-ink:#A9C8EE; --accent-wash:#18222F;
+      --warn:#E29384; --warn-wash:#2E1E1A;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#161513; --surface:#211F1C; --sunk:#1A1917;
+    --ink:#EEEAE3; --muted:#A39D93; --line:#35322C;
+    --accent:#6E9FDA; --accent-ink:#A9C8EE; --accent-wash:#18222F;
+    --warn:#E29384; --warn-wash:#2E1E1A;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;
+    font-size:var(--step); line-height:1.8;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:740px; margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:40px 72px;
+        display:flex; flex-direction:column; gap:34px}
+  h1{
+    font-family:"Shippori Mincho","Yu Mincho",serif; font-weight:600;
+    font-size:clamp(25px,5.6vw,34px); line-height:1.45; margin:0; text-wrap:balance;
+    letter-spacing:.01em;
+  }
+  .lede{margin:0; color:var(--muted); font-size:calc(var(--step) - .5px)}
+  .rule{height:3px; width:52px; background:var(--accent); border-radius:2px}
+  h2{
+    font-size:calc(var(--step) + 3px); margin:0 0 4px; font-weight:700;
+    display:flex; align-items:baseline; gap:10px; text-wrap:balance;
+  }
+  h2 .no{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.78em;
+    color:var(--accent-ink); letter-spacing:.06em; flex:none;
+  }
+  p{margin:0}
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:20px 18px; display:flex; flex-direction:column; gap:12px;
+  }
+  .tag{
+    align-self:flex-start; font-size:12px; font-weight:700; letter-spacing:.08em;
+    color:var(--accent-ink); background:var(--accent-wash);
+    border-radius:999px; padding:3px 11px; line-height:1.7;
+  }
+  .why{color:var(--muted); font-size:calc(var(--step) - 1px); margin:0}
+  .promptbox{position:relative}
+  pre{
+    margin:0; background:var(--sunk); border:1px solid var(--line); border-radius:8px;
+    padding:15px 14px; overflow-x:auto; white-space:pre-wrap; word-break:break-word;
+    font-family:inherit; font-size:calc(var(--step) - 1px); line-height:1.85;
+    -webkit-user-select:all; user-select:all;
+  }
+  .copy{
+    margin-top:9px; width:100%; min-height:46px; cursor:pointer;
+    font:inherit; font-weight:700; color:#fff; background:var(--accent);
+    border:none; border-radius:7px; letter-spacing:.03em;
+    transition:filter .15s ease;
+  }
+  .copy:hover{filter:brightness(1.07)}
+  .copy:focus-visible{outline:3px solid var(--accent-ink); outline-offset:2px}
+  .copy[data-done="1"]{background:var(--accent-ink)}
+  .note{
+    border-left:3px solid var(--accent); background:var(--accent-wash);
+    padding:13px 15px; border-radius:0 8px 8px 0; font-size:calc(var(--step) - 1px);
+  }
+  .note.warn{border-left-color:var(--warn); background:var(--warn-wash)}
+  .note p + p{margin-top:8px}
+  .ng{margin:0; padding-left:1.15em; display:flex; flex-direction:column; gap:5px;
+      font-size:calc(var(--step) - 1px)}
+  footer{color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:18px}
+  @media (prefers-reduced-motion: reduce){*{transition:none !important}}
+</style>
+<main class="wrap">
+  <header style="display:flex;flex-direction:column;gap:12px">
+    <div class="rule"></div>
+    <h1>GX投資戦略の解説記事<br>画像プロンプト 4枚</h1>
+    <p class="lede">1枚ずつ「コピー」を押して、そのままGeminiに貼ってください。どれも全文です。継ぎ足しはありません。添付の画像は要りません。</p>
+  </header>
+
+  <section class="card">
+    <span class="tag">書き出しの直後（「そもそも『GX』と」の見出しの前）。アイキャッチにも使う</span>
+    <h2><span class="no">01</span>4つの仕事に関わる、国のGX投資戦略</h2>
+    <p class="why">記事の入口の図です。4つの業種を絵で並べ、真ん中に題を置きます。数字は入れません。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で6個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　　「国のGX投資戦略、どこに関わる？」
+1つ目の絵の下　「建設」
+2つ目の絵の下　「採石」
+3つ目の絵の下　「砂利」
+4つ目の絵の下　「運送」
+下の帯　　　　　「二酸化炭素を減らしながら、仕事を続ける」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：同じ大きさの丸い枠を4つ、左から等間隔に並べる。
+・1つ目の丸：黄色いヘルメットとショベルカーの絵。
+・2つ目の丸：岩山を切り出した採石場と、大きな岩の絵。
+・3つ目の丸：灰色の小石が積もった山の絵。
+・4つ目の丸：横から見たダンプカーの絵を1台。
+・それぞれの丸のすぐ下に、その絵の下の文字を1行で置く。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い緑、文字は白。
+・4つの丸は薄い緑の地に、深い緑のふち。
+・絵はやさしい色づかいのイラスト。写真のようにしない。
+・丸の下の文字は黒。
+・下の帯は薄い緑、文字は深い緑。
+
+【4】絵
+・絵は丸の中の4つだけ。人物は描かない。
+・ダンプカーやショベルカーに、会社名、文字、ナンバーを描かない。
+
+【5】描かないもの
+・上の6個にない文字、数字、記号。丸かっこと番号。
+・地球、葉っぱ、CO2の文字、矢印。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「まず、4業種すべてに関わること：燃料代」の節の最後（「建設業：公共工事で」の見出しの前）</span>
+    <h2><span class="no">02</span>二酸化炭素に、だんだんお金がかかる</h2>
+    <p class="why">3つの年度を、右へ上がっていく3段の階段で見せます。段の高さは「同じだけ上がる」とだけ指定します。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で5個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　「二酸化炭素に、だんだんお金がかかる」
+1段目　　 「2026年度 排出量の取引」
+2段目　　 「2028年度 燃料に賦課金」
+3段目　　 「2033年度 排出枠を有料に」
+下の帯　　「最初は軽く、少しずつ引き上げ」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：左から右へ、同じ幅の段を3つ並べた階段を描く。
+　左の1段目がいちばん低く、右へ行くほど同じだけ高くなる。
+　3段目がいちばん高い。段は3つだけ。
+・それぞれの段の上の面に、その段の文字を2行で置く。
+　1行目に年度、2行目にその年度の言葉。年度は大きく、太く。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い緑、文字は白。
+・1段目と3段目は深い緑、段の上の文字は白。
+・2段目だけ橙色、段の上の文字は白。
+・下の帯は薄い緑、文字は深い緑。
+
+【4】絵
+・階段以外の絵は描かない。人物、お金、工場は描かない。
+
+【5】描かないもの
+・上の5個にない文字、数字、記号。丸かっこと番号。
+・金額、円、パーセント、グラフの軸、4段目。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「建設業：公共工事で『グリーン鉄』を使っていく」の節の最後（「工事が増えそうな分野」の見出しの前）</span>
+    <h2><span class="no">03</span>公共工事のグリーン鉄、2030年度から本格活用</h2>
+    <p class="why">左から右へ、3つの箱と矢印で時間の流れを見せます。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で6個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　「公共工事で、グリーン鉄を使っていく」
+左の箱　　　「2026年度 道路と河川で試す」
+真ん中の箱　「2027年度 港湾でも試す」
+右の箱　　　「2030年度 本格的に使う」
+左の箱の下　「これまでに18件」
+下の帯　　　「つくるときの二酸化炭素を減らした鉄」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：同じ大きさの箱を3つ、左から等間隔に並べる。
+　箱と箱のあいだに、右向きの太い矢印を1本ずつ、合わせて2本描く。
+・それぞれの箱の中に、その箱の文字を2行で置く。
+　1行目に年度、2行目にその年度の言葉。年度は大きく、太く。
+・左の箱のすぐ下に「これまでに18件」を1行で置く。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い緑、文字は白。
+・左の箱と真ん中の箱は薄い灰色で、文字は黒。
+・右の箱だけ深い緑で、文字は白。矢印は深い緑。
+・下の帯は薄い緑、文字は深い緑。
+
+【4】絵
+・上の帯のすぐ下、中央に、鉄骨の束（H形の鋼材を数本重ねたもの）の小さな絵を1つだけ描いてよい。
+・それ以外の絵は描かない。人物、橋、建物は描かない。
+
+【5】描かないもの
+・上の6個にない文字、数字、記号。丸かっこと番号。
+・4つ目の箱、3本目の矢印、グラフ、パーセント。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「採石業・砂利採取業：石灰石と、壊したコンクリート」の節の最後（「運送業：トラックの電動化」の見出しの前）</span>
+    <h2><span class="no">04</span>壊したコンクリートの、2つの行き先</h2>
+    <p class="why">左の1つから右の2つへ分かれる図です。分かれ道は矢印2本だけにします。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で6個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　「壊したコンクリートの行き先」
+左の箱　　　「壊したコンクリート」
+右上の箱　　「再生砕石 道路の下地に」
+右下の箱　　「セメントの原料 二酸化炭素を吸わせて石灰石に」
+真ん中の文字「取り合いになるかも」
+下の帯　　　「回収と運搬の仕事も生まれる」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に置く。
+・真ん中の6割：左に箱を1つ、右に箱を上下に2つ置く。右の2つは同じ大きさ。
+・左の箱から右上の箱へ1本、右下の箱へ1本、合わせて2本の矢印を描く。
+・2本の矢印のあいだの中央に「取り合いになるかも」を1行で置く。
+・左の箱の中に「壊したコンクリート」を置き、その上に、割れたコンクリートの塊の小さな絵を1つ描く。
+・右上の箱の中に「再生砕石 道路の下地に」を2行で置く。1行目が「再生砕石」。
+・右下の箱の中に「セメントの原料 二酸化炭素を吸わせて石灰石に」を2行で置く。1行目が「セメントの原料」。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い緑、文字は白。
+・左の箱は薄い灰色で、文字は黒。
+・右上の箱は深い緑で、文字は白。右下の箱は薄い茶色で、文字は黒。
+・矢印は深い緑。「取り合いになるかも」の文字は橙色。
+・下の帯は薄い緑、文字は深い緑。
+
+【4】絵
+・左の箱の上のコンクリートの塊の絵だけ。それ以外の絵は描かない。人物は描かない。
+
+【5】描かないもの
+・上の6個にない文字、数字、記号。丸かっこと番号。
+・CO2、化学式、パーセント、3本目の矢印。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="note" style="display:flex;flex-direction:column;gap:8px">
+    <p><strong>受け取ったら、拡大して1字ずつ確かめてください。</strong></p>
+    <p>とくに見るところ：02の階段が3段で右へ上がっているか、年度（2026・2028・2033）が正しい段にあるか。03の年度（2026・2027・2030）と「18件」。04の矢印が2本で、左から右へ分かれているか。勝手に足された数字や金額がないか。</p>
+    <p>右下のキラキラした印は、Geminiが自動で入れる透かしです。消さずにそのまま使います。</p>
+  </section>
+</main>
+<script>
+(function(){
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pre = btn.parentNode.querySelector('pre');
+      if(!pre) return;
+      var text = pre.textContent;
+      var done = function(ok){
+        btn.textContent = ok ? 'コピーしました' : '枠をタップして選択してください';
+        btn.dataset.done = ok ? '1' : '';
+        setTimeout(function(){ btn.textContent='コピー'; btn.dataset.done=''; }, 2200);
+      };
+      try{
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){done(true);}, function(){done(false);});
+          return;
+        }
+      }catch(e){}
+      try{
+        var sel = window.getSelection(), r = document.createRange();
+        r.selectNodeContents(pre); sel.removeAllRanges(); sel.addRange(r);
+        done(document.execCommand && document.execCommand('copy'));
+      }catch(e){ done(false); }
+    });
+  });
+})();
+</script>
