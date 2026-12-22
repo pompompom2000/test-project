@@ -21,7 +21,9 @@ GAZOU = {
   '02': (6553, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：公共工事で「グリーン鉄」を使っていく',
          u'二酸化炭素にだんだんお金がかかる仕組みを、右へ上がる3段の階段で示した図。2026年度は排出量の取引、2028年度は燃料に賦課金、2033年度は排出枠を有料に。最初は軽く、少しずつ引き上げ。',
          u'2028年度からの燃料への賦課金が、ダンプや重機の燃料代に関わってきます。', False),
-  # '03': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：工事が増えそうな分野', ..., False),
+  '03': (6555, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：工事が増えそうな分野',
+         u'公共工事でグリーン鉄を使っていく流れを、3つの箱と矢印で示した図。2026年度は道路と河川で試す（これまでに18件）、2027年度は港湾でも試す、2030年度は本格的に使う。グリーン鉄は、つくるときの二酸化炭素を減らした鉄。',
+         u'国の公共工事では、2030年度からグリーン鉄を本格的に使う方針です。', False),
   # '04': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">運送業：トラックの電動化', ..., False),
 }
 
