@@ -24,7 +24,9 @@ GAZOU = {
   '03': (6555, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：工事が増えそうな分野',
          u'公共工事でグリーン鉄を使っていく流れを、3つの箱と矢印で示した図。2026年度は道路と河川で試す（これまでに18件）、2027年度は港湾でも試す、2030年度は本格的に使う。グリーン鉄は、つくるときの二酸化炭素を減らした鉄。',
          u'国の公共工事では、2030年度からグリーン鉄を本格的に使う方針です。', False),
-  # '04': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">運送業：トラックの電動化', ..., False),
+  '04': (6557, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">運送業：トラックの電動化',
+         u'壊したコンクリートの2つの行き先を示した図。道路の下地に使う再生砕石と、二酸化炭素を吸わせて石灰石に戻すセメントの原料。間に「取り合いになるかも」、下に「回収と運搬の仕事も生まれる」。',
+         u'壊したコンクリートは、再生砕石の原料にも、これからのセメントの原料にもなります。', False),
 }
 
 def yobu(p, obj=None):
