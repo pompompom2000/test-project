@@ -15,7 +15,9 @@ SLUG = 'gx-bunya-betsu-toushi-ver4'
 # 番号: (メディアID, 直前に差し込む目印, 代替テキスト, キャプション, アイキャッチにするか)
 GAZOU = {
   # 画像を受け取ったら、メディアIDと説明を入れて有効にする。目印は記事の中にちょうど1回ずつあることを確かめ済み（12月22日）
-  # '01': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">そもそも「GX」と、この資料は何か', ..., True),
+  '01': (6551, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">そもそも「GX」と、この資料は何か',
+         u'国のGX投資戦略がどの仕事に関わるかを示す図。建設、採石、砂利、運送の4つの絵が並び、下に「二酸化炭素を減らしながら、仕事を続ける」。',
+         u'建設・採石・砂利・運送。国のGX投資戦略は、この4つの仕事にも関わってきます。', True),
   # '02': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：公共工事で「グリーン鉄」を使っていく', ..., False),
   # '03': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">建設業：工事が増えそうな分野', ..., False),
   # '04': (ID, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">運送業：トラックの電動化', ..., False),
