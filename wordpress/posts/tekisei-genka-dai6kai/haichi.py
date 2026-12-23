@@ -23,6 +23,9 @@ GAZOU = {
   '03': (6566, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">5つの業種に関わるところ',
          u'一般の箱型トラックとダンプ車の比較。ダンプ車は車両代が2割増し、燃料・修理が3割増しで、適正原価は約9％高く算定される。荷物を積まずに戻る道のりも原価に入る',
          u'ダンプ車は、車両代と燃料・修理の費用に割増しがつきます（国の試算、数字は精査中）', False),
+  '04': (6568, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">まとめ',
+         u'いまから準備しておくこと。運ぶ側は毎月の記録を残す、書面で申し入れる。頼む側は運搬費の予算を組む、売り値に反映する',
+         u'運ぶ側も頼む側も、2028年夏に向けて、いまから準備を進めておくと安心です', False),
 }
 
 def yobu(p, obj=None):
