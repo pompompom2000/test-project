@@ -1,0 +1,368 @@
+<title>適正原価の続報② 画像プロンプト</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --paper:#F1F1EE; --surface:#FFFFFF; --sunk:#E8E7E2;
+    --ink:#262421; --muted:#6C6960; --line:#D6D4CD;
+    --accent:#1F4E86; --accent-ink:#163A66; --accent-wash:#E2EAF5;
+    --warn:#8A3B2E; --warn-wash:#F7E7E3;
+    --step:clamp(15px,1.4vw,16px);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#161513; --surface:#211F1C; --sunk:#1A1917;
+      --ink:#EEEAE3; --muted:#A39D93; --line:#35322C;
+      --accent:#6E9FDA; --accent-ink:#A9C8EE; --accent-wash:#18222F;
+      --warn:#E29384; --warn-wash:#2E1E1A;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#161513; --surface:#211F1C; --sunk:#1A1917;
+    --ink:#EEEAE3; --muted:#A39D93; --line:#35322C;
+    --accent:#6E9FDA; --accent-ink:#A9C8EE; --accent-wash:#18222F;
+    --warn:#E29384; --warn-wash:#2E1E1A;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;
+    font-size:var(--step); line-height:1.8;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:740px; margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:40px 72px;
+        display:flex; flex-direction:column; gap:34px}
+  h1{
+    font-family:"Shippori Mincho","Yu Mincho",serif; font-weight:600;
+    font-size:clamp(25px,5.6vw,34px); line-height:1.45; margin:0; text-wrap:balance;
+    letter-spacing:.01em;
+  }
+  .lede{margin:0; color:var(--muted); font-size:calc(var(--step) - .5px)}
+  .rule{height:3px; width:52px; background:var(--accent); border-radius:2px}
+  h2{
+    font-size:calc(var(--step) + 3px); margin:0 0 4px; font-weight:700;
+    display:flex; align-items:baseline; gap:10px; text-wrap:balance;
+  }
+  h2 .no{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.78em;
+    color:var(--accent-ink); letter-spacing:.06em; flex:none;
+  }
+  p{margin:0}
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:20px 18px; display:flex; flex-direction:column; gap:12px;
+  }
+  .tag{
+    align-self:flex-start; font-size:12px; font-weight:700; letter-spacing:.08em;
+    color:var(--accent-ink); background:var(--accent-wash);
+    border-radius:999px; padding:3px 11px; line-height:1.7;
+  }
+  .why{color:var(--muted); font-size:calc(var(--step) - 1px); margin:0}
+  .promptbox{position:relative}
+  pre{
+    margin:0; background:var(--sunk); border:1px solid var(--line); border-radius:8px;
+    padding:15px 14px; overflow-x:auto; white-space:pre-wrap; word-break:break-word;
+    font-family:inherit; font-size:calc(var(--step) - 1px); line-height:1.85;
+    -webkit-user-select:all; user-select:all;
+  }
+  .copy{
+    margin-top:9px; width:100%; min-height:46px; cursor:pointer;
+    font:inherit; font-weight:700; color:#fff; background:var(--accent);
+    border:none; border-radius:7px; letter-spacing:.03em;
+    transition:filter .15s ease;
+  }
+  .copy:hover{filter:brightness(1.07)}
+  .copy:focus-visible{outline:3px solid var(--accent-ink); outline-offset:2px}
+  .copy[data-done="1"]{background:var(--accent-ink)}
+  .note{
+    border-left:3px solid var(--accent); background:var(--accent-wash);
+    padding:13px 15px; border-radius:0 8px 8px 0; font-size:calc(var(--step) - 1px);
+  }
+  .note.warn{border-left-color:var(--warn); background:var(--warn-wash)}
+  .note p + p{margin-top:8px}
+  .ng{margin:0; padding-left:1.15em; display:flex; flex-direction:column; gap:5px;
+      font-size:calc(var(--step) - 1px)}
+  footer{color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:18px}
+  @media (prefers-reduced-motion: reduce){*{transition:none !important}}
+</style>
+<main class="wrap">
+  <header style="display:flex;flex-direction:column;gap:12px">
+    <div class="rule"></div>
+    <h1>適正原価の続報②<br>画像プロンプト 4枚</h1>
+    <p class="lede">1枚ずつ「コピー」を押して、そのままGeminiに貼ってください。どれも全文です。継ぎ足しはありません。添付の画像は要りません。</p>
+  </header>
+
+  <section class="card">
+    <span class="tag">3つ目の段落（「石名坂は、土木工事をし」）の直後、「おさらい」の見出しの前。アイキャッチにも使う</span>
+    <h2><span class="no">01</span>トラックの運賃に、国が最低ラインを決める</h2>
+    <p class="why">記事の入口の図です。5つの業種を丸い枠で並べ、上下の帯に題を置きます。金額は入れません。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で7個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　　　「トラック運賃の最低ライン、適正原価」
+1つ目の丸の下　　「建設」
+2つ目の丸の下　　「採石」
+3つ目の丸の下　　「砂利」
+4つ目の丸の下　　「産廃」
+5つ目の丸の下　　「運送」
+下の帯　　　　　　「2028年夏から、段階的に始まる」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に、1行で置く。
+・真ん中の6割：同じ大きさの丸い枠を5つ、左から等間隔に1列で並べる。
+・1つ目の丸：黄色いヘルメットとショベルカーの絵。
+・2つ目の丸：岩山を切り出した採石場の絵。
+・3つ目の丸：灰色の小石が積もった山の絵。
+・4つ目の丸：木くずやコンクリートのかけらを積んだ、ふたのない箱の絵。
+・5つ目の丸：横から見たダンプカーの絵を1台。
+・それぞれの丸のすぐ下に、その丸の文字を1行で置く。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い紺色、文字は白。
+・5つの丸は薄い水色の地に、紺色のふち。
+・絵はやさしい色づかいのイラスト。写真のようにしない。
+・丸の下の文字は黒。
+・下の帯は薄い水色、文字は深い紺色。
+
+【4】絵
+・絵は丸の中の5つだけ。人物は描かない。
+・ダンプカーやショベルカーに、会社名、文字、ナンバーを描かない。
+
+【5】描かないもの
+・上の7個にない文字、数字、記号。丸かっこと番号。
+・お金、硬貨、お札、円の記号、矢印。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「判定に使う金額は」の表の直後、「人件費は都道府県ごとの」の段落の前</span>
+    <h2><span class="no">02</span>判定の金額を、3年かけて引き上げる</h2>
+    <p class="why">右へ上がる3段の階段です。段の高さは「同じだけ上がる」とだけ指定し、大きさを金額に合わせて描かせないようにしています。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で8個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　「判定の金額を、毎年少しずつ引き上げ」
+1段目の上　　「2028年夏」
+1段目の中　　「約967万円」
+2段目の上　　「2029年夏」
+2段目の中　　「約1,054万円」
+3段目の上　　「2030年6月まで」
+3段目の中　　「約1,141万円」
+下の帯　　　　「中型トラック1台・1年あたりの目安」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に、1行で置く。
+・真ん中の6割：左から右へ上がっていく3段の階段。
+・3つの段は同じ幅。段の高さは、1段ごとに同じだけ上がる。
+・金額の大きさに合わせて、段の高さや幅を変えないでください。
+・それぞれの段のすぐ上に年の文字、段の中に金額の文字を、1行で置く。
+・3段目のいちばん上に、小さな旗を1本立てる。
+・下の2割：横いっぱいの帯。下の帯の文字を中央に、1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い紺色、文字は白。
+・階段は、1段目が薄い水色、2段目が水色、3段目が紺色。
+・段の中の金額の文字は、1段目と2段目は紺色、3段目は白。
+・段の上の年の文字は黒。
+・下の帯は薄い水色、文字は深い紺色。
+
+【4】絵
+・絵は階段と、3段目の小さな旗だけ。人物、トラック、建物は描かない。
+・旗に文字や模様を描かない。
+
+【5】描かないもの
+・上の8個にない文字、数字、記号。丸かっこと番号。
+・グラフの目盛り、縦の軸、横の軸、矢印、パーセントの文字。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「ダンプ車は『約9％高く』算定される」の節の最後（「5つの業種に関わるところ」の見出しの前）</span>
+    <h2><span class="no">03</span>ダンプ車は約9％高く、空で戻る分も原価に</h2>
+    <p class="why">箱型トラックとダンプカーを左右に並べ、ダンプカーの側に割増しを2つ書きます。下の帯で、空で戻る分の話を添えます。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で6個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　　　「ダンプ車は、約9％高く算定」
+左の絵の下　　　　「一般の箱型トラック」
+右の絵の下　　　　「ダンプ車」
+右の1つ目の札　　「車両代 2割増し」
+右の2つ目の札　　「燃料・修理 3割増し」
+下の帯　　　　　　「荷物を積まずに戻る道のりも、原価に入る」
+
+【2】置き方
+・画面を上から3つに分ける。上が2割、真ん中が6割、下が2割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に、1行で置く。
+・真ん中の6割：左右に半分ずつ分ける。左右の枠は同じ大きさ。
+・左半分：横から見た、荷台が四角い箱のトラックを1台。すぐ下に左の文字。
+・右半分：横から見たダンプカーを1台。すぐ下に右の文字。
+・ダンプカーの上に、同じ大きさの角の丸い札を2枚、縦に重ねて置く。
+　上の札に1つ目の札の文字、下の札に2つ目の札の文字を入れる。
+・2台のトラックは同じ大きさで描く。
+・下の2割：横いっぱいの帯。帯の左はしに、空の荷台で道を走るダンプカーの小さな絵。
+　下の帯の文字は、その絵の右に1行で置く。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い紺色、文字は白。
+・左の枠は薄い灰色の地、右の枠は薄い水色の地。
+・2枚の札はだいだい色の地に、白い文字。
+・絵の下の文字は黒。
+・下の帯は薄い水色、文字は深い紺色。
+
+【4】絵
+・絵はトラック3台だけ（左の箱型、右のダンプ、下の帯の小さなダンプ）。人物は描かない。
+・トラックに、会社名、文字、ナンバーを描かない。
+
+【5】描かないもの
+・上の6個にない文字、数字、記号。丸かっこと番号。
+・お金、硬貨、円の記号、矢印、グラフ。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <span class="tag">「石名坂としては」の段落の直後、「まとめ」の見出しの前</span>
+    <h2><span class="no">04</span>運ぶ側と頼む側、いまからの準備</h2>
+    <p class="why">左右に「運ぶ側」と「頼む側」を分け、それぞれ2つずつ、やることを札にします。</p>
+    <div class="promptbox">
+<pre>日本語のインフォグラフィックを1枚、描いてください。
+これは、私が指定した文字をそのまま画像にする作業です。
+内容を考えたり、数字を足したりする必要はありません。
+
+【1】画像に入れる文字（全部で7個）
+下の「」の中の文字だけを入れてください。
+「」の記号そのものは、画像に入れないでください。
+番号、記号、かっこは、画像に入れないでください。
+
+上の帯　　　　　　「いまから準備しておくこと」
+左の見出し　　　　「運ぶ側」
+左の1つ目の札　　「毎月の記録を残す」
+左の2つ目の札　　「書面で申し入れる」
+右の見出し　　　　「頼む側」
+右の1つ目の札　　「運搬費の予算を組む」
+右の2つ目の札　　「売り値に反映する」
+
+【2】置き方
+・画面を上から2つに分ける。上が2割、下が8割。
+・上の2割：横いっぱいの帯。上の帯の文字を中央に、1行で置く。
+・下の8割：左右に半分ずつ分ける。左右の枠は同じ大きさ。
+・左の枠：いちばん上に左の見出し。その下にダンプカーの小さな絵。
+　その下に、同じ大きさの横長の札を2枚、縦に並べる。上の札に1つ目、下の札に2つ目の文字。
+・右の枠：いちばん上に右の見出し。その下に、書類を挟んだクリップボードの小さな絵。
+　その下に、同じ大きさの横長の札を2枚、縦に並べる。上の札に1つ目、下の札に2つ目の文字。
+・4枚の札は、すべて同じ大きさ。札の左はしに、小さなチェックの印を1つずつ。
+・上下に空白を残さない。全体を画面いっぱいに広げる。
+・画像の右下の角には、文字を置かないでください。
+　縦横それぞれ1割ほどを、文字のない場所にしてください。
+　（この場所に、画像を作った道具の印が自動で入るためです）
+
+【3】色
+・背景は白。上の帯は深い紺色、文字は白。
+・左の枠は薄い水色の地、見出しは深い紺色。
+・右の枠は薄い黄色の地、見出しは茶色。
+・札は白い地に灰色のふち、文字は黒。チェックの印は緑。
+
+【4】絵
+・絵は、左のダンプカーと右のクリップボードの2つだけ。人物は描かない。
+・ダンプカーとクリップボードに、会社名、文字、ナンバーを描かない。
+
+【5】描かないもの
+・上の7個にない文字、数字、記号。丸かっこと番号。
+・お金、硬貨、円の記号、矢印、握手する手。
+・出典、官公庁名、団体名、会議名、調査結果という文字。
+・国の紋章、印章、ロゴ、実在する企業名、実在する建物。
+
+【6】仕上げ
+・16:9の横長。太くて読みやすいゴシック体。</pre>
+      <button class="copy" type="button">コピー</button>
+    </div>
+  </section>
+
+  <section class="note" style="display:flex;flex-direction:column;gap:8px">
+    <p><strong>受け取ったら、拡大して1字ずつ確かめてください。</strong></p>
+    <p>とくに見るところ：01の丸が5つで、「産廃」が抜けていないか。02の階段が3段で右へ上がり、年と金額の組み合わせ（2028年夏＝約967万円、2029年夏＝約1,054万円、2030年6月まで＝約1,141万円）が合っているか。03の札が「2割」「3割」で、左右が入れ替わっていないか。04の札が4枚で、左が運ぶ側、右が頼む側になっているか。勝手に足された数字や金額がないか。</p>
+    <p>右下のキラキラした印は、Geminiが自動で入れる透かしです。消さずにそのまま使います。</p>
+  </section>
+</main>
+<script>
+(function(){
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pre = btn.parentNode.querySelector('pre');
+      if(!pre) return;
+      var text = pre.textContent;
+      var done = function(ok){
+        btn.textContent = ok ? 'コピーしました' : '枠をタップして選択してください';
+        btn.dataset.done = ok ? '1' : '';
+        setTimeout(function(){ btn.textContent='コピー'; btn.dataset.done=''; }, 2200);
+      };
+      try{
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){done(true);}, function(){done(false);});
+          return;
+        }
+      }catch(e){}
+      try{
+        var sel = window.getSelection(), r = document.createRange();
+        r.selectNodeContents(pre); sel.removeAllRanges(); sel.addRange(r);
+        done(document.execCommand && document.execCommand('copy'));
+      }catch(e){ done(false); }
+    });
+  });
+})();
+</script>
