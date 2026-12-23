@@ -6,6 +6,7 @@ import os, sys, json, base64, urllib.request as ur
 SITE = 'https://www.ishinazaka.co.jp/wp-json'
 ZU = {
  '01': ('tekisei-dai6-01-gyoshu.jpg', u'トラック運賃の最低ライン「適正原価」に関わる5つの業種（建設・採石・砂利・産廃・運送）。2028年夏から段階的に始まる', u'適正原価に関わる5つの業種'),
+ '02': ('tekisei-dai6-02-kaidan.jpg', u'適正原価の判定の金額を毎年少しずつ引き上げる3段の階段。2028年夏は約967万円、2029年夏は約1,054万円、2030年6月までに約1,141万円（中型トラック1台・1年あたりの目安）', u'判定の金額の段階的な引き上げ'),
 }
 SRC, BAN = sys.argv[1], sys.argv[2]
 NAME, ALT, TITLE = ZU[BAN]
