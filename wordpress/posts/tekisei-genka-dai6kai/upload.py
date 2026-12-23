@@ -5,7 +5,7 @@ u"""適正原価の続報②に入れるGeminiの画像を、メディアに登�
 import os, sys, json, base64, urllib.request as ur
 SITE = 'https://www.ishinazaka.co.jp/wp-json'
 ZU = {
- # '01': ('tekisei-dai6-01-xxx.jpg', u'代替テキスト', u'タイトル'),
+ '01': ('tekisei-dai6-01-gyoshu.jpg', u'トラック運賃の最低ライン「適正原価」に関わる5つの業種（建設・採石・砂利・産廃・運送）。2028年夏から段階的に始まる', u'適正原価に関わる5つの業種'),
 }
 SRC, BAN = sys.argv[1], sys.argv[2]
 NAME, ALT, TITLE = ZU[BAN]

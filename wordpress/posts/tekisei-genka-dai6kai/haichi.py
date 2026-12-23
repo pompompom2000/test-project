@@ -14,7 +14,9 @@ PID = 6559
 SLUG = 'tekisei-genka-dai6kai-teigen'
 # 番号: (メディアID, 直前に差し込む目印, 代替テキスト, キャプション, アイキャッチにするか)
 GAZOU = {
-  # '01': (メディアID, u'目印', u'代替テキスト', u'キャプション', True),
+  '01': (6562, u'<!-- wp:heading {"level":3,"fontSize":"medium"} -->\n<h3 class="wp-block-heading has-medium-font-size">おさらい：適正原価は',
+         u'トラック運賃の最低ライン「適正原価」に関わる5つの業種（建設・採石・砂利・産廃・運送）。2028年夏から段階的に始まる',
+         u'適正原価は、建設・採石・砂利・産廃・運送の仕事にも関わってきます', True),
 }
 
 def yobu(p, obj=None):
