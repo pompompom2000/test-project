@@ -20,6 +20,10 @@
 .ladder div:last-child{border-bottom:0;}
 .ladder .lv{ font-weight:700; }
 .big{ font-size:11pt; font-weight:700; color:var(--navy); }
+.fig{ margin:4mm 0 2mm; page-break-inside:avoid; }
+.fig svg{ width:100%; height:auto; display:block; }
+.fig .cap{ font-size:8pt; color:var(--grey); margin-top:1.5mm; line-height:1.55;}
+.fig .figno{ font-size:8pt; font-weight:700; color:var(--navy2); letter-spacing:.1em; margin-bottom:1.5mm;}
 </style>
 </head><body>
 
@@ -387,6 +391,87 @@
   <p>逆に言えば、<strong>どれか一つでも欠ければ許可は要りません。</strong>
   事務連絡は、許可が不要になる2つの場合を示しました。</p>
 
+
+  <div class="fig">
+    <div class="figno">図1　白ナンバーで運んでよいかの判断フロー</div>
+    <svg viewBox="0 0 780 470" xmlns="http://www.w3.org/2000/svg"
+         font-family="Noto Sans CJK JP, sans-serif" font-size="13">
+      <defs>
+        <marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+          <path d="M0,0 L9,4.5 L0,9 z" fill="#16395C"/>
+        </marker>
+      </defs>
+      <g stroke="#16395C" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+        <path d="M390,42 L390,56 L195,56 L195,70"/>
+        <path d="M390,42 L390,56 L585,56 L585,70"/>
+        <path d="M195,112 L195,126"/>
+        <path d="M585,112 L585,126"/>
+        <path d="M195,164 L195,378"/>
+        <path d="M585,164 L585,180 L475,180 L475,194"/>
+        <path d="M585,164 L585,180 L675,180 L675,194"/>
+        <path d="M475,252 L475,264 L412,264 L412,278"/>
+        <path d="M475,252 L475,264 L542,264 L542,278"/>
+        <path d="M412,336 L412,378"/>
+        <path d="M542,336 L542,378"/>
+        <path d="M675,252 L675,378"/>
+      </g>
+
+      <rect x="265" y="8" width="250" height="34" rx="3" fill="#F2F4F7" stroke="#16395C"
+            stroke-width="1.2" stroke-dasharray="5 3"/>
+      <text x="390" y="30" text-anchor="middle" fill="#16395C" font-weight="700">貨物を運送する者にとって</text>
+
+      <rect x="30" y="70" width="330" height="42" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="195" y="88" text-anchor="middle" fill="#0D2438">運送する貨物は</text>
+      <text x="195" y="105" text-anchor="middle" fill="#0D2438" font-weight="700">自ら所有する貨物である</text>
+
+      <rect x="420" y="70" width="330" height="42" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="585" y="88" text-anchor="middle" fill="#0D2438">運送する貨物は</text>
+      <text x="585" y="105" text-anchor="middle" fill="#0D2438" font-weight="700">他者が所有する貨物である</text>
+
+      <rect x="105" y="126" width="180" height="38" rx="3" fill="#F2F4F7" stroke="#16395C" stroke-width="1.2"/>
+      <text x="195" y="150" text-anchor="middle" fill="#0D2438">自ら運送を行う　<tspan font-size="11" fill="#8A6100" font-weight="700">※</tspan></text>
+
+      <rect x="495" y="126" width="180" height="38" rx="3" fill="#F2F4F7" stroke="#16395C" stroke-width="1.2"/>
+      <text x="585" y="150" text-anchor="middle" fill="#0D2438">自ら運送を行う　<tspan font-size="11" fill="#8A6100" font-weight="700">※</tspan></text>
+
+      <rect x="390" y="194" width="170" height="58" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="475" y="213" text-anchor="middle" fill="#0D2438" font-size="12">生業と密接不可分で</text>
+      <text x="475" y="229" text-anchor="middle" fill="#0D2438" font-size="12">その業務に付帯する</text>
+      <text x="475" y="245" text-anchor="middle" fill="#186B3F" font-size="12" font-weight="700">運送である</text>
+
+      <rect x="590" y="194" width="170" height="58" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="675" y="213" text-anchor="middle" fill="#0D2438" font-size="12">生業と密接不可分で</text>
+      <text x="675" y="229" text-anchor="middle" fill="#0D2438" font-size="12">その業務に付帯する</text>
+      <text x="675" y="245" text-anchor="middle" fill="#A8261C" font-size="12" font-weight="700">運送ではない</text>
+
+      <rect x="355" y="278" width="115" height="58" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="412" y="297" text-anchor="middle" fill="#0D2438" font-size="12">運送行為の対価</text>
+      <text x="412" y="313" text-anchor="middle" fill="#0D2438" font-size="12">としての有償性</text>
+      <text x="412" y="329" text-anchor="middle" fill="#186B3F" font-size="12" font-weight="700">がない</text>
+
+      <rect x="485" y="278" width="115" height="58" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="542" y="297" text-anchor="middle" fill="#0D2438" font-size="12">運送行為の対価</text>
+      <text x="542" y="313" text-anchor="middle" fill="#0D2438" font-size="12">としての有償性</text>
+      <text x="542" y="329" text-anchor="middle" fill="#A8261C" font-size="12" font-weight="700">がある</text>
+
+      <rect x="30" y="378" width="440" height="44" rx="3" fill="#ECF6F0" stroke="#186B3F" stroke-width="2"/>
+      <text x="250" y="406" text-anchor="middle" fill="#186B3F" font-size="17" font-weight="700">許可は不要</text>
+
+      <rect x="490" y="378" width="270" height="44" rx="3" fill="#FDECEA" stroke="#A8261C" stroke-width="2"/>
+      <text x="625" y="406" text-anchor="middle" fill="#A8261C" font-size="17" font-weight="700">許可が必要</text>
+
+      <text x="30" y="448" fill="#4A5663" font-size="11.5">
+        <tspan font-weight="700" fill="#8A6100">※</tspan>
+        <tspan>　当該会社等と雇用関係にある従業員たる運転者（期間雇用又は日雇い雇用等の場合を含む。）に</tspan>
+      </text>
+      <text x="30" y="464" fill="#4A5663" font-size="11.5"><tspan>　　運送行為を行わせることが必要</tspan></text>
+    </svg>
+    <div class="cap">令和8年2月10日付け事務連絡「自家用ダンプカーの貨物自動車運送事業法における取扱いについて」
+    参考フローチャート図をもとに作成。<strong>このフローチャートは自家用ダンプカーを使用した一般的な運送行為に対する
+    許可の必要性の判断フローを示したもので、その他の運送行為に関する許可の必要性の判断フローを網羅的に示したものではない</strong>
+    ことに留意してください（同事務連絡の注記）。</div>
+  </div>
+
   <h3>許可が要らない場合（1）― 自分の荷物を自分で運ぶ</h3>
 
   <table>
@@ -464,6 +549,53 @@
   </div>
 
   <p class="sm">※この事務連絡により、「廃棄物処理法と自動車運送事業法との関係」（平成10年3月25日付事務連絡）は<strong>廃止</strong>されました。</p>
+
+  <div class="fig">
+    <div class="figno">図2　廃棄物を運ぶときの判断フロー</div>
+    <svg viewBox="0 0 780 290" xmlns="http://www.w3.org/2000/svg"
+         font-family="Noto Sans CJK JP, sans-serif" font-size="13">
+      <g stroke="#16395C" stroke-width="1.6" fill="none" marker-end="url(#ah2)">
+        <path d="M390,46 L390,62"/>
+        <path d="M390,122 L390,138 L205,138 L205,154"/>
+        <path d="M390,122 L390,138 L575,138 L575,154"/>
+        <path d="M205,212 L205,236"/>
+        <path d="M575,212 L575,236"/>
+      </g>
+      <defs>
+        <marker id="ah2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+          <path d="M0,0 L9,4.5 L0,9 z" fill="#16395C"/>
+        </marker>
+      </defs>
+
+      <rect x="265" y="10" width="250" height="36" rx="3" fill="#F2F4F7" stroke="#16395C"
+            stroke-width="1.2" stroke-dasharray="5 3"/>
+      <text x="390" y="34" text-anchor="middle" fill="#16395C" font-weight="700">廃棄物を運ぶとき</text>
+
+      <rect x="175" y="62" width="430" height="60" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="390" y="84" text-anchor="middle" fill="#0D2438" font-size="12">市町村や排出事業者と結んだ<tspan font-weight="700">包括的な委託契約</tspan>に基づき</text>
+      <text x="390" y="102" text-anchor="middle" fill="#0D2438" font-size="12">廃棄物の<tspan font-weight="700">運搬と、その他の処理（収集又は処分）</tspan>を</text>
+      <text x="390" y="117" text-anchor="middle" fill="#0D2438" font-size="12">一体的に実施しているか</text>
+
+      <rect x="60" y="154" width="290" height="58" rx="3" fill="#ECF6F0" stroke="#186B3F" stroke-width="1.4"/>
+      <text x="205" y="176" text-anchor="middle" fill="#186B3F" font-size="13" font-weight="700">一体的に実施している</text>
+      <text x="205" y="196" text-anchor="middle" fill="#0D2438" font-size="11.5">生業と密接不可分で、付帯する運送</text>
+
+      <rect x="430" y="154" width="290" height="58" rx="3" fill="#FDECEA" stroke="#A8261C" stroke-width="1.4"/>
+      <text x="575" y="176" text-anchor="middle" fill="#A8261C" font-size="13" font-weight="700">運搬行為のみを行う</text>
+      <text x="575" y="196" text-anchor="middle" fill="#0D2438" font-size="11.5">収集又は処分を伴わない</text>
+
+      <rect x="60" y="236" width="290" height="42" rx="3" fill="#ECF6F0" stroke="#186B3F" stroke-width="2"/>
+      <text x="205" y="263" text-anchor="middle" fill="#186B3F" font-size="16" font-weight="700">運送業の許可は不要</text>
+
+      <rect x="430" y="236" width="290" height="42" rx="3" fill="#FDECEA" stroke="#A8261C" stroke-width="2"/>
+      <text x="575" y="263" text-anchor="middle" fill="#A8261C" font-size="16" font-weight="700">運送業の許可が必要</text>
+    </svg>
+    <div class="cap">令和8年3月16日付け事務連絡「貨物自動車運送事業法における廃棄物の運送に関する取扱いについて」をもとに作成。<br>
+    <strong>注意：これは「運送業（貨物自動車運送事業）の許可」の話です。</strong>
+    どちらの場合であっても、産業廃棄物を運ぶには<strong>別途「産業廃棄物収集運搬業の許可」（廃棄物処理法14条）が必要</strong>です。
+    2つの許可はまったく別の制度で、どちらか一方では足りません。</div>
+  </div>
+
 
   <div class="box">
     <div class="t">運送業（緑ナンバー）から見た注意点</div>
