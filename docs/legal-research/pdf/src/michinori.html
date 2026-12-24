@@ -828,7 +828,160 @@
     <strong>47都道府県ごとに設定</strong>されます。<strong>岩手県の数値は未公表</strong>です。</p>
   </div>
 
-  <h2>3　ダンプに固有の取扱い</h2>
+  <h2>3　何を積み上げた数字なのか</h2>
+
+  <p>適正原価は、<strong>かかる費用を一つずつ積み上げて</strong>作られています。
+  「いくらにしよう」と決めた数字ではありません。何が入っているかを見ます。</p>
+
+  <div class="fig">
+    <div class="figno">図4　適正原価の中身（中型車・4tクラス1台当たり／年間）</div>
+    <svg viewBox="0 0 780 120" xmlns="http://www.w3.org/2000/svg"
+         font-family="Noto Sans CJK JP, sans-serif" font-size="12.5">
+      <rect x="20" y="20" width="572" height="46" fill="#E8EDF3" stroke="#16395C" stroke-width="1.4"/>
+      <rect x="592" y="20" width="168" height="46" fill="#EAF2EC" stroke="#186B3F" stroke-width="1.4"/>
+      <text x="306" y="41" text-anchor="middle" fill="#16395C" font-weight="700" font-size="14">固定費</text>
+      <text x="306" y="59" text-anchor="middle" fill="#0D2438" font-size="12">8,701,133円（約76%）</text>
+      <text x="676" y="41" text-anchor="middle" fill="#186B3F" font-weight="700" font-size="14">変動費</text>
+      <text x="676" y="59" text-anchor="middle" fill="#0D2438" font-size="12">2,690,453円（約24%）</text>
+      <text x="20" y="14" fill="#4A5663" font-size="11">走った距離に関係なく出ていくお金</text>
+      <text x="592" y="14" fill="#4A5663" font-size="11">走った分だけ出ていくお金</text>
+      <path d="M20,76 L20,86 L760,86 L760,76" stroke="#16395C" stroke-width="1.2" fill="none"/>
+      <text x="390" y="106" text-anchor="middle" fill="#16395C" font-weight="700" font-size="15">合計　11,408,673円</text>
+    </svg>
+  </div>
+
+  <table>
+    <tr><th style="width:52%">固定費　8,701,133円</th><th>変動費　2,690,453円</th></tr>
+    <tr><td><strong>基準内人件費　5,978,546円</strong>（全体の約52%）</td><td><strong>燃料費　1,580,762円</strong></td></tr>
+    <tr><td>間接費（固定費相当分）　1,336,334円</td><td>間接費（変動費相当分）　751,174円</td></tr>
+    <tr><td>減価償却費（車両費）　1,114,143円</td><td>車検・修理費　180,851円</td></tr>
+    <tr><td>その他費用（公租公課・借入金利息・荷役関連費用）　177,776円</td><td>オイル・タイヤ・尿素水費　177,664円</td></tr>
+    <tr><td><strong>輸送の安全確保に必要な経費　94,334円</strong></td><td><strong>投資の原資　17,087円</strong></td></tr>
+  </table>
+
+  <div class="box">
+    <div class="t">ここで押さえる3つ</div>
+    <p>① <strong>半分以上が人件費です。</strong>5,978,546円は<strong>全産業平均の賃金</strong>をもとにした額で、
+    各社の実際の支払額ではありません。<strong>「全産業並みの賃金を払えるだけの原価を認める」</strong>という思想です。</p>
+    <p>② <strong>新しく入った費目が2つあります。</strong>「輸送の安全確保に必要な経費」（点呼・適性診断・アルコール検知器・
+    デジタコ・ドラレコ等）と「事業を継続して遂行するために必要不可欠な投資の原資」（人材確保・育成、労働環境改善、
+    コンプライアンス、BCP）。<strong>標準的運賃にはなかった項目です。</strong></p>
+    <p style="margin-bottom:0">③ <strong>利潤は1円も入っていません。</strong>これは原価であって運賃ではありません。</p>
+  </div>
+
+  <h3>主な前提</h3>
+
+  <table>
+    <tr><th style="width:36%">項目</th><th>値</th></tr>
+    <tr><td>車両の償却年数</td><td><strong>7年</strong>（法定耐用年数4年と平均車齢10.7年の<strong>和半7.35年</strong>を端数処理）</td></tr>
+    <tr><td>燃料費の基準価格</td><td><strong>130円/L</strong>（標準的運賃は120円/L）。これを上回る分は燃料サーチャージで収受</td></tr>
+    <tr><td>投資の原資</td><td>運賃原価の<strong>0.15%</strong></td></tr>
+    <tr><td>利用運送手数料</td><td><strong>10%</strong>（実態調査の平均値・中央値がいずれも10%）。<strong>荷主→元請の1回分のみ</strong></td></tr>
+    <tr><td>年間の所定内労働時間</td><td><strong>2,086時間</strong>（試算上の設定。<strong>実運用では各社の実績値</strong>を使う）</td></tr>
+    <tr><td>地域の区分</td><td><strong>47都道府県ごと</strong>（営業所の所在地）。人件費の地域差を反映</td></tr>
+    <tr><td>車格の区分</td><td>小型（2t）・中型（4t）・大型（10t）・トレーラー（20t）の<strong>4区分</strong>。バン型が前提</td></tr>
+  </table>
+
+  <h2>4　どうやって計算するのか</h2>
+
+  <div class="box danger">
+    <div class="t">よくある誤解を先に</div>
+    <p style="margin-bottom:0"><strong>11,408,673円は「1台を1年使うといくらかかるか」の金額です。</strong>
+    1運行の運賃ではありません。<strong>タリフ表（距離いくらで何円）は告示されません。</strong>
+    告示されるのは<strong>算定式と単価</strong>で、そこに<strong>自社の実績値を代入して</strong>自社の適正原価を出します。</p>
+  </div>
+
+  <div class="fig">
+    <div class="figno">図5　適正原価の算定式</div>
+    <svg viewBox="0 0 780 210" xmlns="http://www.w3.org/2000/svg"
+         font-family="Noto Sans CJK JP, sans-serif" font-size="12.5">
+      <rect x="20" y="14" width="740" height="60" rx="3" fill="#E8EDF3" stroke="#16395C" stroke-width="1.4"/>
+      <text x="36" y="36" fill="#16395C" font-weight="700" font-size="13">運賃原価</text>
+      <rect x="110" y="22" width="150" height="20" rx="2" fill="#FFFFFF" stroke="#16395C"/>
+      <text x="185" y="37" text-anchor="middle" fill="#0D2438" font-size="11.5">時間当たり固定費</text>
+      <text x="272" y="37" fill="#16395C" font-weight="700">×</text>
+      <rect x="292" y="22" width="150" height="20" rx="2" fill="#FDF4E2" stroke="#8A6100"/>
+      <text x="367" y="37" text-anchor="middle" fill="#8A6100" font-size="11.5" font-weight="700">総稼働時間</text>
+      <text x="456" y="37" fill="#16395C" font-weight="700">＋</text>
+      <rect x="478" y="22" width="150" height="20" rx="2" fill="#FFFFFF" stroke="#16395C"/>
+      <text x="553" y="37" text-anchor="middle" fill="#0D2438" font-size="11.5">キロ当たり変動費</text>
+      <text x="640" y="37" fill="#16395C" font-weight="700">×</text>
+      <rect x="658" y="22" width="92" height="20" rx="2" fill="#FDF4E2" stroke="#8A6100"/>
+      <text x="704" y="37" text-anchor="middle" fill="#8A6100" font-size="11.5" font-weight="700">総走行距離</text>
+      <text x="110" y="62" fill="#4A5663" font-size="11">白い箱＝国が告示する単価（固定）　／　</text>
+      <text x="355" y="62" fill="#8A6100" font-size="11" font-weight="700">琥珀の箱＝自社の実績値を入れるところ</text>
+
+      <g stroke="#16395C" stroke-width="1.4" fill="none"><path d="M390,74 L390,86"/></g>
+      <rect x="20" y="86" width="740" height="56" rx="3" fill="#FFFFFF" stroke="#16395C" stroke-width="1.2"/>
+      <text x="36" y="108" fill="#16395C" font-weight="700" font-size="13">これに足す</text>
+      <text x="130" y="108" fill="#0D2438" font-size="12">＋ 投資の原資（運賃原価×0.15%）　＋ 利用運送手数料（10%・委託する場合）</text>
+      <text x="130" y="130" fill="#0D2438" font-size="12">＋ 料金原価（待機・荷役などの時間×単価）　＋ 燃料サーチャージ　＋ 実費（高速・フェリー等）</text>
+
+      <rect x="20" y="156" width="740" height="40" rx="3" fill="#EAF2EC" stroke="#186B3F" stroke-width="2"/>
+      <text x="390" y="182" text-anchor="middle" fill="#186B3F" font-size="16" font-weight="700">＝　自社の適正原価</text>
+    </svg>
+    <div class="cap">※ 総稼働時間・総走行距離は<strong>実車時間・実車距離に限りません</strong>。
+    荷物の積載の有無にかかわらず、<strong>実際に稼働した時間・走行した距離</strong>が対象です（空車回送を含む）。</div>
+  </div>
+
+  <div class="box good">
+    <div class="t">つまり、自社で測らないと自社の数字が出ません</div>
+    <p style="margin-bottom:0">琥珀色の箱が<strong>自社の実績値</strong>です。
+    <strong>車両ごとの総稼働時間と総走行距離（回送を含む）</strong>が分からないと、
+    自社の適正原価は計算できません。<strong>2027年の告示を待ってから集め始めても間に合いません。</strong>
+    なお、全日本トラック協会や国において、<strong>簡易に算出できるシステム</strong>を整備すべきとされています。</p>
+  </div>
+
+  <h2>5　なぜ「下位15%」なのか</h2>
+
+  <p>適正原価水準は、<strong>適正に事業を運営している事業者の原価分布の下位15%</strong>に置かれます
+  （人件費を除く。人件費は全産業平均を使うため）。<strong>なぜ平均ではなく下位15%なのか</strong>には理由があります。</p>
+
+  <div class="step">
+    <div class="n">理由1</div>
+    <p style="margin-bottom:0">適正原価は「<strong>最低限必要となる原価</strong>」という性格を持つから。
+    平均を取ると「普通の会社の原価」になってしまい、最低限の線にならない。</p>
+  </div>
+
+  <div class="step">
+    <div class="n">理由2</div>
+    <p style="margin-bottom:0">かといって<strong>いちばん下を取ることもできない</strong>。
+    原価分布の最下位には、<strong>著しく低廉な運賃での取引を常態化させている事業者</strong>が含まれているため。
+    標準的運賃の5割未満しか収受できていない事業者は<strong>約10〜15%</strong>で推移しており、
+    その影響を取り除く線として15%が選ばれました。</p>
+  </div>
+
+  <div class="box">
+    <div class="t">「標準的運賃の5割未満」の会社はどういう会社か</div>
+    <p>国の分析では3つの型に分かれます。</p>
+    <p>① <strong>大企業グループ傘下の中堅物流企業</strong> ― グループ全体で収益を確保するため、
+    運送事業単体では採算が合わない運賃でも取引を継続している可能性</p>
+    <p>② <strong>倉庫・荷役・検品などを併営する複合物流企業</strong> ― 運送以外の事業で採算を補完している可能性</p>
+    <p style="margin-bottom:0">③ <strong>小規模・単一拠点型の地域運送事業者</strong> ― 運賃交渉力が弱く、
+    <strong>事業継続に必要な最低限の運賃すら収受できていない</strong>可能性</p>
+  </div>
+
+  <p>①と②は<strong>安く受けられる事情がある</strong>会社、③は<strong>安く受けざるを得ない</strong>会社です。
+  <strong>どちらも運賃の下押し圧力になっている</strong>ので、その影響を一定程度排除する、という考え方です。
+  ③については「<strong>地域の実情に応じて必要な支援等を講じる</strong>」とされています。</p>
+
+  <h3>算定の対象になる会社の条件</h3>
+
+  <p>そもそも「適正に事業を運営している事業者」だけを母集団にします。次の5つで絞られます。</p>
+
+  <table>
+    <tr><td style="width:6%" class="big">1</td><td><strong>最低車両数割れ（5両未満）の事業者でない</strong>こと</td></tr>
+    <tr><td class="big">2</td><td>直近の決算期間中に、行政処分により<strong>事業停止処分を受けていない</strong>こと</td></tr>
+    <tr><td class="big">3</td><td>決算期を変更したことにより最近1年間の実績収支を確定できない事業者でないこと</td></tr>
+    <tr><td class="big">4</td><td>災害その他の特殊事情により原価が著しく高額又は低額となっていないこと</td></tr>
+    <tr><td class="big">5</td><td>設立、合併、事業譲渡、事業譲受があった時点から<strong>2年以上経過</strong>していること</td></tr>
+  </table>
+
+  <p class="sm">当初は「直近の決算期の営業損益が黒字であること」「債務超過でないこと」も条件に入っていましたが、
+  <strong>「必要な投資をした結果、一時的に赤字になることもある」という指摘を受けて削除</strong>されました。
+  これにより適正原価水準は<strong>約1.3%下がって</strong>います。</p>
+
+  <h2>6　ダンプに固有の取扱い</h2>
 
   <p><span class="who w-un">運送業</span><span class="who w-ken">建設業</span>
   <span class="who w-sai">採石・砂利</span></p>
@@ -866,7 +1019,7 @@
   <p>標準的運賃にあった<strong>荷待ち・荷役作業等が2時間を超えた場合の5割増</strong>は、適正原価では設定されません。
   実際の時間に応じた割増賃金が原価に反映されるから、という理由です。<strong>ここは不利に働きます。</strong></p>
 
-  <h2>4　いつまでに何をするのか</h2>
+  <h2>7　いつまでに何をするのか</h2>
 
   <table class="tl">
     <tr><th>時期</th><th>何が起きるか</th></tr>
@@ -877,7 +1030,79 @@
     <tr><td class="yr">2030年6月まで</td><td><strong>許可更新の申請が始まる。</strong>ここで適正原価水準に到達していることが必要</td></tr>
   </table>
 
-  <div class="verdict">
+<h2>8　制度が入ると何が起きると見込まれているか</h2>
+
+  <p>国が示した試算です。<strong>いずれも「数字精査中」の扱い</strong>ですが、規模感は参考になります。</p>
+
+  <table>
+    <tr><th style="width:52%">項目</th><th>試算</th></tr>
+    <tr><td><strong>適正原価水準を下回る事業者</strong></td><td><strong>約3割</strong>（事業者数の34.5%、運賃収入シェアの23.9%）</td></tr>
+    <tr><td>下位15%付近の事業者に必要な原価上昇</td><td><strong>約3割（+29%）</strong></td></tr>
+    <tr><td>業界全体の運賃収入の増加</td><td><strong>約7.6%</strong></td></tr>
+    <tr><td>荷主の支払物流費全体への影響</td><td>約5.02%増</td></tr>
+    <tr><td>荷主企業の売上高比での影響</td><td>約0.23%増</td></tr>
+    <tr><td><strong>最終製品価格への影響</strong></td><td><strong>約0.22%増</strong>（価格転嫁率を100%と仮定しても約0.57%）</td></tr>
+  </table>
+
+  <p class="sm">参考：全国の消費者物価指数は直近5年間で約12%上昇、前年比では約3.2%の上昇。</p>
+
+  <div class="box good">
+    <div class="t">交渉の場で使える言い方</div>
+    <p style="margin-bottom:0"><strong>「運賃が上がると物価が上がる」という反論に対しては、
+    国の試算で最終製品価格への影響は約0.22%</strong>とされています。
+    一方で<strong>運ぶ側は約3割の原価上昇を求められます</strong>。
+    この<strong>非対称</strong>が、制度の説明としていちばん分かりやすい数字です。</p>
+  </div>
+
+  <h2>9　まだ動くかもしれない点</h2>
+
+  <div class="box note">
+    <div class="t">提言はまだ「素案」です</div>
+    <p style="margin-bottom:0">有識者検討会の提言は2026年12月時点で<strong>素案の段階</strong>で、
+    「今後の検討事項等」「おわりに」の章が空欄のままです。
+    当初は第6回でとりまとめの予定でしたが<strong>1回分ずつ後ろにずれており</strong>、第7回以降が想定されます。
+    <strong>そして単価そのものは、2027年初〜夏ごろに運輸審議会で審議されて決まります。</strong></p>
+  </div>
+
+  <p>荷主側の5団体（経団連・日本商工会議所・全国中小企業団体中央会・全国商工会連合会・全国農業協同組合中央会）が
+  <strong>見直しを求めている点</strong>は次のとおりです。<strong>ここが動くと金額が変わります。</strong></p>
+
+  <table>
+    <tr><th style="width:30%">論点</th><th style="width:33%">いまの案</th><th>荷主側の主張</th></tr>
+    <tr><td><strong>水準の置き方</strong></td><td>原価分布の<strong>下位15%</strong></td>
+      <td>「最低限必要な原価」なら<strong>最下限水準</strong>にすべき</td></tr>
+    <tr><td><strong>車両の償却年数</strong></td><td><strong>7年</strong></td>
+      <td>平均車齢が10年を超えているのだから<strong>10年</strong>に</td></tr>
+    <tr><td><strong>段階的導入の期間</strong></td><td><strong>3年</strong></td><td><strong>5年程度</strong>に</td></tr>
+    <tr><td><strong>違反の判定期間</strong></td><td>2年連続<strong>又は</strong>5年平均</td>
+      <td>許可期間に合わせ<strong>5年平均のみ</strong>で</td></tr>
+    <tr><td>利用運送手数料</td><td>一律<strong>10%</strong></td><td>「0%〜10%」等の<strong>幅</strong>を</td></tr>
+    <tr><td>間接費</td><td>総原価の約<strong>23%</strong></td>
+      <td>内訳が不明。<strong>ブラックボックス化して不信感がぬぐえない</strong></td></tr>
+  </table>
+
+  <div class="box">
+    <div class="t">運送事業者側の声も載っています</div>
+    <p>検討会の資料には、運送事業者からの意見もそのまま載っています。</p>
+    <p>「国と同じ前提（年2,086時間・年約7万km）に自社コストを換算すると、利潤を加えた売上は年約1,066万円であるが、
+    <strong>適正原価はこれより約14%高い水準</strong>」</p>
+    <p style="margin-bottom:0">「我々物流事業者は<strong>ほとんどの波動を吸収せざるを得なく、適正でない運賃が据え置かれている状況を
+    何十年と耐えてきている。心情とすれば即時施行が願い</strong>」</p>
+  </div>
+
+  <div class="box danger">
+    <div class="t">当社に直接響く未確定事項が2つ</div>
+    <p>① <strong>大型車（10tクラス）の費用モデルが未公表です。</strong>
+    公表されているのは中型車（4tクラス）だけで、荷主団体からも開示要求が出ています。
+    <strong>ダンプの主力車格の金額は、現時点では出せません。</strong>中型車から按分するのも危険です
+    （車両費も人件費も車格で差があるため）。</p>
+    <p style="margin-bottom:0">② <strong>岩手県の適正原価水準が未公表です。</strong>
+    47都道府県ごとに設定され、地域差は小さくありません。
+    公表されている例では<strong>宮崎県が9,650,732円で全国比約85%</strong>です。
+    <strong>岩手県も全国平均より低く出る可能性が高い</strong>と見ておくべきです。</p>
+  </div>
+
+    <div class="verdict">
     <div class="vh">なぜ「2028年問題」と呼ぶのか</div>
     <div class="vb">
       <p><strong>2024年問題＝運べなくなる問題。</strong>労働時間の上限で輸送力が足りなくなる。</p>
