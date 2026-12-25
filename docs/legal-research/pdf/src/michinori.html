@@ -22,6 +22,18 @@
 .big{ font-size:11pt; font-weight:700; color:var(--navy); }
 body{ line-break: strict; }
 .nb{ white-space: nowrap; }
+.form{ border-collapse:collapse; width:100%; margin:3mm 0 2mm; font-size:8.4pt; }
+.form th{ background:#F2F4F7; color:#16395C; font-weight:700; text-align:left;
+          padding:1.5mm 2mm; border:0.5pt solid #9AA6B2; width:30%; vertical-align:top;}
+.form td{ padding:1.5mm 2mm; border:0.5pt solid #9AA6B2; vertical-align:top;}
+.form .mk{ display:inline-block; background:#16395C; color:#fff; font-weight:700;
+           border-radius:2px; padding:0 1.2mm; margin-right:1.2mm; font-size:7.8pt;}
+.form tr.sum td, .form tr.sum th{ background:#E8EDF3; font-weight:700; }
+.led{ border-collapse:collapse; width:100%; margin:3mm 0 2mm; font-size:7.8pt;}
+.led th{ background:#16395C; color:#fff; padding:1.3mm 1.5mm; text-align:left; font-size:7.6pt;}
+.led th.req{ background:#A8261C; }
+.led td{ border-bottom:0.5pt solid #9AA6B2; padding:1.3mm 1.5mm; }
+.exno{ font-size:8pt; font-weight:700; color:var(--navy2); letter-spacing:.1em; margin:4mm 0 1.5mm;}
 .fig{ margin:4mm 0 2mm; page-break-inside:avoid; }
 .fig svg{ width:100%; height:auto; display:block; }
 .fig .cap{ font-size:8pt; color:var(--grey); margin-top:1.5mm; line-height:1.55;}
@@ -408,17 +420,81 @@ body{ line-break: strict; }
     <tr><td>⑥ 書面を交付した年月日</td><td>―</td></tr>
   </table>
 
-  <p class="sm">メールなど電磁的方法でも可（相手方が承諾している場合）。<strong>交付した書面の写しは1年間保存</strong>。</p>
+  <h3>誰が誰に交付するのか ― 2つの系統があります</h3>
+
+  <table>
+    <tr><th style="width:22%">条文</th><th style="width:40%">誰が誰に</th><th>向き</th></tr>
+    <tr><td><strong>法12条1項</strong></td><td>真荷主　⇔　運送事業者・利用運送事業者</td>
+      <td class="ok"><strong>相互に交付</strong>（どちらも出す）</td></tr>
+    <tr><td><strong>法24条2項</strong></td><td>元請・下請（他社に運ばせる側）　→　委託先</td>
+      <td><strong>委託元から委託先へ</strong>（一方向）</td></tr>
+  </table>
+
+  <p class="sm">「真荷主」とは、①自らの事業に関して②運送事業者・利用運送事業者と運送契約を締結して運送を委託する者で、
+  ③自身は運送事業者・利用運送事業者でないもの（法12条2項）。
+  <strong>建設会社や砕石販売会社が運送を頼むとき、ここに立ちます。</strong>一般消費者は該当しません。</p>
+
+  <div class="box danger">
+    <div class="t">積込み・取卸しは「運賃」に混ぜられません</div>
+    <p>積込み・取卸し等の荷役作業や附帯業務は、原則として<strong>「運送の役務以外の役務」</strong>にあたり、
+    <strong>運賃とは別建てで対価を設定する必要があります</strong>（上の表の②）。
+    <strong>個建運賃でも別建てが必要です。</strong></p>
+    <p style="margin-bottom:0">例外は<strong>時間制運賃</strong>で、その時間内の積込み・取卸しの対価を運賃に含めることができます。
+    ただしその場合も<strong>「積込み・取卸しが発生する旨」は必ず書かなければなりません。</strong></p>
+  </div>
+
+  <p class="sm">メールなど電磁的方法でも交付できますが、<strong>相手方の事前の承諾が必要</strong>です
+  （法12条3項・24条3項）。承諾は電磁的方法の「種類及び内容」を示して取得します。
+  <strong>交付した書面の写しは1年間保存</strong>します。</p>
+
+  <h2>2　書面の記入例</h2>
+
+  <p>砕石を現場へ納入し、帰りに残土を運ぶ、という典型的なダンプ案件で書いてみます。
+  <strong>丸数字は、上の法定記載事項の番号です。</strong></p>
+
+  <div class="exno">記入例1　運送申込書／運送引受書（○○建設＝真荷主　→　A運送＝運送事業者）</div>
+
+  <table class="form">
+    <tr><th><span class="mk">⑥</span>交付年月日</th><td>2026年4月10日</td></tr>
+    <tr><th><span class="mk">④</span>申込者（真荷主）</th>
+      <td>○○建設株式会社／岩手県○○市○○町1-2-3／担当　○○　TEL 019-○○○-○○○○</td></tr>
+    <tr><th><span class="mk">④</span>引受者（運送事業者）</th>
+      <td>A運送株式会社／岩手県○○市○○町4-5-6／担当　○○　TEL 019-○○○-○○○○</td></tr>
+    <tr><th>品名／重量</th><td>砕石（RC-40）／10,000kg（1運行あたり）　×　3運行</td></tr>
+    <tr><th>発地／希望日時</th><td>□□砕石プラント（岩手県○○市○○）／2026年4月15日　7:30</td></tr>
+    <tr><th>着地／希望日時</th><td>○○建設　△△工事現場（岩手県○○市○○）／2026年4月15日　8:30</td></tr>
+    <tr><th><span class="mk">①</span>運送の役務の内容<br>及びその対価</th>
+      <td>上記区間の運送（大型ダンプ・10tクラス）　18,000円／運行　×　3運行　＝　<strong>54,000円</strong></td></tr>
+    <tr><th><span class="mk">②</span>運送以外の役務の内容<br>及びその対価</th>
+      <td>現場内での敷均し　3,000円／回　×　3回　＝　<strong>9,000円</strong><br>
+      待機料（30分ごと1,890円）　1時間分　＝　<strong>3,780円</strong></td></tr>
+    <tr><th><span class="mk">③</span>特別に生ずる費用<br>に係る料金</th>
+      <td>燃料サーチャージ（基準価格との差額×使用量）　<strong>2,400円</strong><br>
+      有料道路利用料（実費・税込）　<strong>1,200円</strong></td></tr>
+    <tr class="sum"><th>小計／消費税／合計</th>
+      <td>小計 69,180円　／　消費税（10%）6,918円　／　有料道路利用料 1,200円　／　<strong>合計 77,298円</strong></td></tr>
+    <tr><th><span class="mk">⑤</span>運賃及び料金の<br>支払の方法</th>
+      <td>月末締め　翌月末日　銀行振込（振込手数料は申込者負担）</td></tr>
+    <tr><th>備考</th><td>待機時間　1時間　／　敷均し作業時間　1時間</td></tr>
+    <tr><th>実運送体制管理簿に<br>関する通知</th>
+      <td>元請事業者名：A運送株式会社／元請担当者名：○○／真荷主名：○○建設株式会社／<strong>引受者（貴社）請負次数：元請け</strong>
+      <br><span class="sm">※この運送が実運送体制管理簿の作成対象（1.5トン以上）である場合に記載します</span></td></tr>
+  </table>
+
+  <p class="sm">※ 金額は記入例です。実際の金額は当事者間で決めてください。
+  <strong>合計金額そのものは法定記載事項ではありません</strong>が、受託者が対価を明確に把握できる状態にする必要があります。</p>
+
+
 
   <div class="box good">
     <div class="t">これは運送会社にとって武器になります</div>
-    <p style="margin-bottom:0">これまで「積込みもやってよ」「荷待ちは当たり前」と無償で押しつけられていた作業が、
+    <p style="margin-bottom:0"><strong>記入例1の②と③の欄があることが大事です。</strong>これまで「積込みもやってよ」「荷待ちは当たり前」と無償で押しつけられていた作業が、
     <strong>書面に書いて対価を取る対象</strong>になりました。<strong>契約にない附帯業務</strong>は、
     トラック・物流Gメンによる是正指導の対象（違反原因行為）でもあります。
     実際、Gメンが把握した違反原因行為のうち<strong>「契約にない附帯業務」は29%</strong>を占めています。</p>
   </div>
 
-  <h2>2　実運送体制管理簿 ― 誰が本当に運んだかを記録する</h2>
+  <h2>3　実運送体制管理簿 ― 誰が本当に運んだかを記録する</h2>
 
   <p><span class="who w-un">運送業</span></p>
 
@@ -432,10 +508,76 @@ body{ line-break: strict; }
     <tr><td>自社だけで運ぶ場合</td><td><strong>作成不要</strong></td></tr>
   </table>
 
-  <p>あわせて、委託を受けた側には<strong>下請情報の通知義務</strong>、実際に運んだ側には<strong>実運送事業者情報の通知義務</strong>がかかります。
-  <strong>多重下請けの構造を見えるようにする</strong>のが目的です。</p>
+  <div class="box good">
+    <div class="t">様式の定めはありません</div>
+    <p style="margin-bottom:0"><strong>国が決めた様式はなく、既存の配車表を活用してかまいません。</strong>
+    作成期限の定めもありませんが、<strong>運送が終わったら遅滞なく</strong>が望ましいとされています。
+    電磁的記録（Excel等）でも差し支えありません。</p>
+  </div>
 
-  <h2>3　荷主の側の義務</h2>
+  <p>あわせて、<strong>3方向の通知義務</strong>がかかります。<strong>多重下請けの構造を見えるようにする</strong>のが目的です。</p>
+
+  <table>
+    <tr><th style="width:26%">誰が</th><th style="width:20%">誰に</th><th>何を</th></tr>
+    <tr><td><strong>元請</strong></td><td>委託先へ</td>
+      <td><strong>元請連絡事項</strong>（元請の商号・連絡先、真荷主の商号又は名称 等）</td></tr>
+    <tr><td>中間の事業者</td><td>さらに下へ</td><td>元請連絡事項　＋　<strong>請負階層</strong></td></tr>
+    <tr><td><strong>実際に運んだ事業者</strong></td><td>元請へ</td>
+      <td>自社の商号又は名称／運んだ貨物の内容及び区間／請負階層</td></tr>
+  </table>
+
+  <p class="sm"><strong>真荷主は、業務取扱時間内であればいつでも、元請に対して管理簿の閲覧・謄写を請求できます</strong>（法24条の5第5項）。
+  <strong>見られる前提で作ってください。</strong></p>
+
+  <h2>4　実運送体制管理簿の記入例</h2>
+
+  <p>砕石の納入と残土の運搬を、自社と下請で分担した2日分です。</p>
+
+  <div class="exno">記入例2　実運送体制管理簿（作成者：A運送株式会社＝元請）</div>
+
+  <table class="led">
+    <tr>
+      <th>積込日</th>
+      <th class="req">真荷主の商号<br>又は名称</th>
+      <th class="req">運送区間</th>
+      <th class="req">貨物の内容</th>
+      <th class="req">実運送事業者の<br>商号又は名称</th>
+      <th class="req">請負階層</th>
+      <th>車番</th>
+      <th>ドライバー名</th>
+    </tr>
+    <tr><td>4/15（水）</td><td>○○建設株式会社</td><td>□□砕石プラント<br>〜△△工事現場</td><td>砕石（RC-40）</td>
+      <td>A運送株式会社</td><td><strong>元請け</strong></td><td>11-11</td><td>○○</td></tr>
+    <tr><td>4/15（水）</td><td>○○建設株式会社</td><td>□□砕石プラント<br>〜△△工事現場</td><td>砕石（RC-40）</td>
+      <td>B運輸有限会社</td><td><strong>1次請</strong></td><td>22-22</td><td>○○</td></tr>
+    <tr><td>4/16（木）</td><td>○○建設株式会社</td><td>△△工事現場<br>〜●●残土受入地</td><td>建設発生土</td>
+      <td>B運輸有限会社</td><td><strong>1次請</strong></td><td>22-22</td><td>○○</td></tr>
+    <tr><td>4/16（木）</td><td>○○建設株式会社</td><td>△△工事現場<br>〜●●残土受入地</td><td>建設発生土</td>
+      <td>C建材株式会社</td><td><strong>2次請</strong></td><td>33-33</td><td>○○</td></tr>
+  </table>
+
+  <p class="sm"><span style="color:#A8261C;font-weight:700">赤い見出しの5列が法定の記載事項</span>です。
+  <strong>車番とドライバー名は任意</strong>ですが、配車表を兼ねるなら入れたほうが実務的です。</p>
+
+  <div class="box">
+    <div class="t">書くときの3つのポイント</div>
+    <p>① <strong>自社が運んだ分も書きます。</strong>上の1行目がそれです。
+    「他社に出した分だけ」ではありません。<strong>誰が運んだかを全部並べる</strong>のが管理簿です。</p>
+    <p>② <strong>請負階層は「真荷主との契約の後に結ばれた運送契約の数」です。</strong>
+    真荷主から直接受けたのが<strong>元請け</strong>、そこから1回出したら<strong>1次請</strong>、もう1回出したら<strong>2次請</strong>。
+    <strong>2026年4月からは、再委託は2回以内とする努力義務</strong>が入りました。上の4行目（2次請）が上限の目安です。</p>
+    <p style="margin-bottom:0">③ <strong>真荷主の欄には「○○建設株式会社」と書きます。</strong>
+    元請の運送会社ではありません。<strong>いちばん上流で運送を発注した荷主</strong>です。</p>
+  </div>
+
+  <div class="box note">
+    <div class="t">作らなくてよい場合もあります</div>
+    <p style="margin-bottom:0">災害その他緊急やむを得ない場合のほか、
+    <strong>引受けの時点で、元請から最下層までの一連の委託関係が明らかな場合</strong>は、
+    運送ごとに作成する必要はありません。<strong>固定の協力会社だけで回している現場</strong>は、ここに当たることがあります。</p>
+  </div>
+
+  <h2>5　荷主の側の義務</h2>
 
   <p><span class="who w-ken">建設業</span><span class="who w-sai">採石・砂利</span>
   <strong>荷主・物流事業者には、物流効率化の取組の努力義務</strong>が課されました。

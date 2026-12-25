@@ -5,7 +5,7 @@ out = d / "2024年から2030年への道のり.pdf"
 hdr = '<div></div>'
 ftr = ('<div style="width:100%;font-family:sans-serif;font-size:7pt;color:#5c6873;'
        'padding:0 14mm;display:flex;justify-content:space-between;">'
-       '<span>2024年から2030年への道のり ｜ 社内・取引先説明用 ｜ 2026年12月24日</span>'
+       '<span>2024年から2030年への道のり ｜ 社内・取引先説明用 ｜ 2026年12月25日</span>'
        '<span class="pageNumber"></span></div>')
 def chromium_path():
     """同梱のChromiumを探す。バージョン番号は環境が作り直されると変わるので直書きしない。
