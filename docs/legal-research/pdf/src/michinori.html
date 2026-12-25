@@ -20,6 +20,8 @@
 .ladder div:last-child{border-bottom:0;}
 .ladder .lv{ font-weight:700; }
 .big{ font-size:11pt; font-weight:700; color:var(--navy); }
+body{ line-break: strict; }
+.nb{ white-space: nowrap; }
 .fig{ margin:4mm 0 2mm; page-break-inside:avoid; }
 .fig svg{ width:100%; height:auto; display:block; }
 .fig .cap{ font-size:8pt; color:var(--grey); margin-top:1.5mm; line-height:1.55;}
@@ -703,7 +705,7 @@
     <div class="n">その1</div>
     <h4>違法な「白トラ」に関する荷主等の取締り</h4>
     <p><strong>何人も、無許可でトラック運送事業を営む者に貨物の運送を委託してはならない</strong>（法65条の2）。
-    違反すると<strong>100万円以下の罰金</strong>。</p>
+    違反すると<strong class="nb">100万円以下の罰金</strong>。</p>
     <p style="margin-bottom:0">これまでは、違法な白トラは<strong>運んだ側</strong>が処罰対象で、頼んだ側は幇助犯・共同正犯にあたる場合に限られていました。
     <strong>今後は、荷主側が違法な白トラと認識して発注しただけで違法となり得ます。</strong>
     あわせて、トラック・物流Gメンによる是正指導の対象にもなります。</p>
@@ -725,13 +727,13 @@
     <strong>運送利用管理規程の作成義務、運送利用管理者の選任義務</strong>も新設されています。</p>
   </div>
 
-  <h2>5　うちのこのケースはどうなのか</h2>
+  <h2>4　うちのこのケースはどうなのか</h2>
 
   <p>国土交通省は、2月10日事務連絡とあわせて<strong>Q&amp;A</strong>を公表しています
   （<strong>建設事業Q&amp;A 全21問</strong>、<strong>資材・骨材関連事業Q&amp;A 全26問</strong>。令和8年3月31日時点）。
   現場から出た具体的な質問に国が答えたもので、<strong>ここがいちばん実務に近い</strong>資料です。</p>
 
-  <p>当社グループに関係の深いものを抜き出しました。<strong>判定の印は次のとおりです。</strong></p>
+  <p>運送業・建設業・採石業・砂利採取業・産業廃棄物業に関係の深いものを抜き出しました。<strong>判定の印は次のとおりです。</strong></p>
 
   <div class="axis">
     <div><span class="lb">緑</span><span class="vl">許可不要</span></div>
@@ -910,7 +912,7 @@
     そのまま根拠にできません。</strong>上の9と12がそれです。<strong>使う前に運輸局に確認してください。</strong></p>
   </div>
 
-  <h2>6　実際に何が起きているか</h2>
+  <h2>5　実際に何が起きているか</h2>
 
   <table>
     <tr><th style="width:22%">時期・場所</th><th>内容</th></tr>
@@ -1020,33 +1022,58 @@
 
   <div class="fig">
     <div class="figno">図4　適正原価の中身（中型車・4tクラス1台当たり／年間）</div>
-    <svg viewBox="0 0 780 120" xmlns="http://www.w3.org/2000/svg"
+    <svg viewBox="0 0 780 152" xmlns="http://www.w3.org/2000/svg"
          font-family="Noto Sans CJK JP, sans-serif" font-size="12.5">
-      <rect x="20" y="20" width="572" height="46" fill="#E8EDF3" stroke="#16395C" stroke-width="1.4"/>
-      <rect x="592" y="20" width="168" height="46" fill="#EAF2EC" stroke="#186B3F" stroke-width="1.4"/>
-      <text x="306" y="41" text-anchor="middle" fill="#16395C" font-weight="700" font-size="14">固定費</text>
-      <text x="306" y="59" text-anchor="middle" fill="#0D2438" font-size="12">8,701,133円（約76%）</text>
-      <text x="676" y="41" text-anchor="middle" fill="#186B3F" font-weight="700" font-size="14">変動費</text>
-      <text x="676" y="59" text-anchor="middle" fill="#0D2438" font-size="12">2,690,453円（約24%）</text>
-      <text x="20" y="14" fill="#4A5663" font-size="11">走った距離に関係なく出ていくお金</text>
-      <text x="592" y="14" fill="#4A5663" font-size="11">走った分だけ出ていくお金</text>
-      <path d="M20,76 L20,86 L760,86 L760,76" stroke="#16395C" stroke-width="1.2" fill="none"/>
-      <text x="390" y="106" text-anchor="middle" fill="#16395C" font-weight="700" font-size="15">合計　11,408,673円</text>
+      <rect x="20" y="24" width="565" height="46" fill="#E8EDF3" stroke="#16395C" stroke-width="1.4"/>
+      <rect x="585" y="24" width="174" height="46" fill="#EAF2EC" stroke="#186B3F" stroke-width="1.4"/>
+      <rect x="759" y="24" width="1.2" height="46" fill="#8A6100"/>
+      <text x="302" y="45" text-anchor="middle" fill="#16395C" font-weight="700" font-size="14">固定費</text>
+      <text x="302" y="63" text-anchor="middle" fill="#0D2438" font-size="12">8,701,133円（76.3%）</text>
+      <text x="672" y="45" text-anchor="middle" fill="#186B3F" font-weight="700" font-size="14">変動費</text>
+      <text x="672" y="63" text-anchor="middle" fill="#0D2438" font-size="12">2,690,453円（23.6%）</text>
+      <text x="20" y="18" fill="#4A5663" font-size="11">走った距離に関係なく出ていくお金</text>
+      <text x="585" y="18" fill="#4A5663" font-size="11">走った分だけ出ていくお金</text>
+      <path d="M20,78 L20,88 L585,88 L585,78" stroke="#16395C" stroke-width="1.2" fill="none"/>
+      <text x="302" y="104" text-anchor="middle" fill="#16395C" font-size="12">運賃原価　11,391,586円</text>
+      <path d="M700,74 L730,96" stroke="#8A6100" stroke-width="1.2" fill="none"/>
+      <text x="575" y="106" fill="#8A6100" font-size="11.5" font-weight="700">＋ 投資の原資 17,087円</text>
+      <text x="575" y="120" fill="#8A6100" font-size="10.5">（運賃原価の0.15%）</text>
+      <path d="M20,128 L760,128" stroke="#16395C" stroke-width="1" fill="none"/>
+      <text x="390" y="146" text-anchor="middle" fill="#16395C" font-weight="700" font-size="15">合計（適正原価水準）　11,408,673円</text>
     </svg>
+    <div class="cap"><strong>投資の原資は、固定費・変動費を合計した「運賃原価」に0.15%を掛けて上乗せするもの</strong>です。
+    固定費や変動費の中に含まれているのではありません（図5の算定式を参照）。</div>
   </div>
 
   <table>
-    <tr><th style="width:52%">固定費　8,701,133円</th><th>変動費　2,690,453円</th></tr>
-    <tr><td><strong>基準内人件費　5,978,546円</strong>（全体の約52%）</td><td><strong>燃料費　1,580,762円</strong></td></tr>
-    <tr><td>間接費（固定費相当分）　1,336,334円</td><td>間接費（変動費相当分）　751,174円</td></tr>
-    <tr><td>減価償却費（車両費）　1,114,143円</td><td>車検・修理費　180,851円</td></tr>
-    <tr><td>その他費用（公租公課・借入金利息・荷役関連費用）　177,776円</td><td>オイル・タイヤ・尿素水費　177,664円</td></tr>
-    <tr><td><strong>輸送の安全確保に必要な経費　94,334円</strong></td><td><strong>投資の原資　17,087円</strong></td></tr>
+    <tr><th style="width:16%">区分</th><th style="width:52%">費目</th><th>金額</th></tr>
+    <tr><td rowspan="5"><strong>固定費</strong><br><span class="sm">走った距離に<br>関係なく出ていく</span></td>
+        <td><strong>基準内人件費</strong></td><td><strong>5,978,546円</strong></td></tr>
+    <tr><td>間接費（固定費相当分）</td><td>1,336,334円</td></tr>
+    <tr><td>減価償却費（車両費）</td><td>1,114,143円</td></tr>
+    <tr><td>その他費用（公租公課・借入金利息・荷役関連費用）</td><td>177,776円</td></tr>
+    <tr><td><strong>輸送の安全確保に必要な経費</strong></td><td>94,334円</td></tr>
+    <tr><td colspan="2" style="text-align:right"><strong>固定費　小計</strong></td><td><strong>8,701,133円</strong></td></tr>
+
+    <tr><td rowspan="4"><strong>変動費</strong><br><span class="sm">走った分だけ<br>出ていく</span></td>
+        <td><strong>燃料費</strong></td><td><strong>1,580,762円</strong></td></tr>
+    <tr><td>間接費（変動費相当分）</td><td>751,174円</td></tr>
+    <tr><td>車検・修理費</td><td>180,851円</td></tr>
+    <tr><td>オイル・タイヤ・尿素水費</td><td>177,664円</td></tr>
+    <tr><td colspan="2" style="text-align:right"><strong>変動費　小計</strong></td><td><strong>2,690,453円</strong></td></tr>
+
+    <tr><td colspan="2" style="text-align:right">運賃原価（固定費＋変動費）</td><td>11,391,586円</td></tr>
+    <tr><td colspan="2" style="text-align:right"><strong>投資の原資</strong>（運賃原価×0.15%）</td><td><strong>17,087円</strong></td></tr>
+    <tr><td colspan="2" style="text-align:right"><strong>合計（適正原価水準）</strong></td><td><strong>11,408,673円</strong></td></tr>
   </table>
+
+  <p class="sm">※ 小計・合計は各費目の積み上げです（端数処理により数円の差が生じる箇所があります）。
+  この表には<strong>料金原価（待機・荷役等）、燃料サーチャージ、利用運送手数料、実費は含まれていません</strong>。
+  それらは図5のとおり、別に加算されます。</p>
 
   <div class="box">
     <div class="t">ここで押さえる3つ</div>
-    <p>① <strong>半分以上が人件費です。</strong>5,978,546円は<strong>全産業平均の賃金</strong>をもとにした額で、
+    <p>① <strong>半分以上が人件費です。</strong>5,978,546円は合計の約52%にあたります。この額は<strong>全産業平均の賃金</strong>をもとにした額で、
     各社の実際の支払額ではありません。<strong>「全産業並みの賃金を払えるだけの原価を認める」</strong>という思想です。</p>
     <p>② <strong>新しく入った費目が2つあります。</strong>「輸送の安全確保に必要な経費」（点呼・適性診断・アルコール検知器・
     デジタコ・ドラレコ等）と「事業を継続して遂行するために必要不可欠な投資の原資」（人材確保・育成、労働環境改善、
@@ -1276,7 +1303,7 @@
   </div>
 
   <div class="box danger">
-    <div class="t">当社に直接響く未確定事項が2つ</div>
+    <div class="t">ダンプ事業者に直接響く未確定事項が2つ</div>
     <p>① <strong>大型車（10tクラス）の費用モデルが未公表です。</strong>
     公表されているのは中型車（4tクラス）だけで、荷主団体からも開示要求が出ています。
     <strong>ダンプの主力車格の金額は、現時点では出せません。</strong>中型車から按分するのも危険です
@@ -1341,7 +1368,7 @@
     <strong>2026年6月19日（一部）／2026年9月16日／2028年12月18日</strong>の3段階です。
     2028年12月18日分は「公布の日から起算して<strong>2年6月を超えない範囲内</strong>において政令で定める日」とされており、
     <strong>準備期間を要する内容（許可制の本体と考えられます）がここに置かれていると見られます。</strong>
-    <strong>どの規定がどの施行日に対応するかは、政令・省令の確認が必要です【要確認】。</strong></p>
+    <strong>どの規定がどの施行日に対応するかは、政令・省令で確認する必要があります。</strong></p>
   </div>
 
   <div class="box danger">
@@ -1429,7 +1456,7 @@
     <tr><th style="width:26%">立場</th><th>注意すること</th></tr>
     <tr><td><strong>荷主・元請として</strong></td>
       <td><strong>使っている車のナンバーを確認する。</strong>違法な白ナンバーに委託すると、
-      自社が100万円以下の罰金とGメンの是正指導の対象になります。<strong>車検証の写しを現場に備える</strong>のが実務上の防御</td></tr>
+      自社が<span class="nb">100万円以下の罰金</span>とGメンの是正指導の対象になります。<strong>車検証の写しを現場に備える</strong>のが実務上の防御</td></tr>
     <tr><td>自社の白ダンプを使うとき</td>
       <td>①自社の荷物か、②生業と密接不可分で付帯か、を確認。<strong>運搬のみ・積込みのみは不可。</strong>
       運転者とは<strong>6つの要件</strong>を満たす雇用関係が必要</td></tr>
@@ -1494,7 +1521,7 @@
   <div class="box note">
     <div class="t">立場が入れ替わることに注意</div>
     <p style="margin-bottom:0">同じ会社が、ある取引では<strong>運び手</strong>、別の取引では<strong>荷主</strong>になります。
-    <strong>荷主の立場に立った瞬間、白トラ委託の罰則（100万円以下）とGメンの是正指導の対象になります。</strong>
+    <strong>荷主の立場に立った瞬間、白トラ委託の罰則（<span class="nb">100万円以下</span>）とGメンの是正指導の対象になります。</strong>
     「うちは運送会社だから分かっている」ではなく、<strong>取引ごとにどちらの立場かを確認してください。</strong></p>
   </div>
 </div>
@@ -1579,8 +1606,7 @@
     <div class="t">この資料の位置づけ</div>
     <p style="margin-bottom:0">社内および取引先への説明用に、<strong>制度の流れを分かりやすさ優先で整理</strong>したものです。
     個別の取引が適法かどうかの判断は、<strong>事実関係によって変わります</strong>。
-    判断に迷う場合は、管轄の運輸局・労働基準監督署・都道府県の担当課にご確認ください。
-    詳細な条文根拠と検証記録は、社内資料 <code>docs/legal-research/</code> にあります。</p>
+    判断に迷う場合は、管轄の運輸局・労働基準監督署・都道府県の担当課にご確認ください。</p>
   </div>
 </div>
 
